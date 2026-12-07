@@ -1,5 +1,6 @@
 package com.egg.arena
 
+import org.json.JSONArray
 import org.json.JSONObject
 import java.util.ArrayDeque
 
@@ -21,24 +22,15 @@ class AutoTracker {
     private var tickId = 0L
 
     var myHero = ""
-        private set
     var manualHero: String? = null // 用户点按覆盖后锁定
     val enemies = LinkedHashSet<String>()
-        private set
     var round = 1
-        private set
     var timerSec = 0
-        private set
     var hpPct = 100
-        private set
     var kills = 0
-        private set
     var deaths = 0
-        private set
     var zonePhase = 0
-        private set
     var offers = listOf<String>()
-        private set
     val owned = LinkedHashSet<String>()
     private var respawnAt = 0L
     private var lastOffersSig = ""
