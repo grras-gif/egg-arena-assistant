@@ -1,0 +1,26 @@
+{
+  "top": {
+    "回合": {
+      "n": 1,
+      "samples": [
+        "第7回合 •00:28"
+      ]
+    },
+    "计时": {
+      "n": 2,
+      "samples": [
+        "[Note: the 'helloworld' demo key is for testing only, not fo",
+        "[Note: the 'helloworld' demo key is for testing only, not fo"
+      ]
+    }
+  },
+  "right": {
+    "计时": {
+      "n": 2,
+      "samples": [
+        "[Note: the 'helloworld' demo key is for testing only, not fo",
+        "[Note: the 'helloworld' demo key is for testing only, not fo"
+      ]
+    }
+  }
+}

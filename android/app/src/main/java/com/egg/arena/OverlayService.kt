@@ -67,15 +67,9 @@ class OverlayService : Service() {
     private var lastText = ""
     private var logFile: File? = null
 
-    // 对局状态（跨帧记忆）
-    private var round = 1
-    private var hpPct = 100
-    private var zonePhase = 0
-    private var myHero = ""
-    private val enemies = LinkedHashSet<String>()
-    private val owned = LinkedHashSet<String>()
-    private var lastOffersSig = ""
-    private var prevState: JSONObject? = null
+    // 对局状态：全自动追踪器（见 AutoTracker.kt）
+    private val tracker = AutoTracker()
+    private var lastPick = ""
     private var deciding = false
 
     // 悬浮窗
@@ -211,27 +205,20 @@ class OverlayService : Service() {
     private fun handleText(text: String) {
         if (text == lastText || lexHeroes.isEmpty()) return
         lastText = text
-        val cards = Parser.matchCards(text, lexCards)
-        val heroes = Parser.matchHeroes(text, lexHeroes, lexCards)
-        round = Parser.roundOf(text, round)
-
-        if (myHero.isEmpty() && heroes.isNotEmpty()) myHero = heroes.first()
-        for (h in heroes) {
-            if (h != myHero && enemies.size < 3) enemies.add(h)
+        val snap = tracker.update(text, lexHeroes, lexCards, System.currentTimeMillis())
+        // 悬浮点实时显示：R回合 + 首推卡
+        if (!expanded) {
+            val pick = lastPick
+            updateBubble(if (pick.isEmpty()) "R${tracker.round}" else "R${tracker.round}·${pick.take(3)}")
         }
-        val offers = cards.take(6)
-        val sig = offers.joinToString(",") + "|" + round + "|" + myHero + "|" + enemies.joinToString(",")
-        if (sig != lastOffersSig && !deciding) {
-            lastOffersSig = sig
-            decideNow(offers)
-        }
+        if (snap.changed && !deciding) decideNow()
     }
 
-    private fun decideNow(offers: List<String>) {
-        if (myHero.isEmpty()) return
+    private fun decideNow() {
+        val hero = tracker.myHero
+        if (hero.isEmpty()) return
         deciding = true
-        val st = Parser.buildState(prevState, round, myHero, enemies.toList(), offers, hpPct, zonePhase)
-        prevState = st
+        val st = tracker.stateJson()
         bridge.call("EggSafe.decide($st)") { raw ->
             deciding = false
             try {
@@ -240,6 +227,8 @@ class OverlayService : Service() {
                     updateBubble("⚠ " + r.optString("error").take(18))
                     return@call
                 }
+                lastPick = r.optJSONObject("build")?.optString("pick", "") ?: ""
+                if (!expanded) updateBubble("R${tracker.round}·${lastPick.take(3)}")
                 render(r)
             } catch (e: Exception) {
                 log("渲染异常: $e")
@@ -412,16 +401,14 @@ class OverlayService : Service() {
             setOnClickListener { cycleHero() }
         }
         val hpSeek = SeekBar(this).apply {
-            max = 100; progress = hpPct
+            max = 100; progress = tracker.hpPct
             setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
-                override fun onProgressChanged(s: SeekBar?, v: Int, f: Boolean) { hpPct = v; hpLabel?.text = "血量 $v%" }
+                override fun onProgressChanged(s: SeekBar?, v: Int, f: Boolean) { tracker.manualHp(v); hpLabel?.text = "血量 $v%" }
                 override fun onStartTrackingTouch(s: SeekBar?) {}
-                override fun onStopTrackingTouch(s: SeekBar?) {
-                    decideNow(lastOffersSig.substringBefore("|").split(",").filter { it.isNotEmpty() })
-                }
+                override fun onStopTrackingTouch(s: SeekBar?) { decideNow() }
             })
         }
-        hpLabel = TextView(this).apply { text = "血量 $hpPct%"; textSize = 11f; setTextColor(Color.WHITE) }
+        hpLabel = TextView(this).apply { text = "血量 ${tracker.hpPct}%"; textSize = 11f; setTextColor(Color.WHITE) }
         panelText = TextView(this).apply {
             text = "识别中…"
             textSize = 11f
@@ -437,16 +424,13 @@ class OverlayService : Service() {
     }
 
     private fun cycleHero() {
-        val candidates = listOf(myHero).filter { it.isNotEmpty() } + enemies.toList()
-        val all = (candidates + lexHeroes).distinct()
+        val all = lexHeroes.distinct()
         if (all.isEmpty()) return
-        val idx = all.indexOf(myHero)
-        val next = all[(idx + 1) % all.size]
-        if (myHero.isNotEmpty()) enemies.add(myHero)
-        enemies.remove(next)
-        myHero = next
-        panelText?.text = "我方已切换：$next\n重新识别中…"
-        decideNow(lastOffersSig.substringBefore("|").split(",").filter { it.isNotEmpty() })
+        val idx = all.indexOf(tracker.myHero)
+        val next = all[(idx + 1).coerceAtLeast(0) % all.size]
+        tracker.manualHero = next
+        panelText?.text = "我方已锁定：$next"
+        decideNow()
     }
 
     private fun togglePanel() {
