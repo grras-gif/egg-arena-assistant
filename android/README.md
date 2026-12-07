@@ -35,3 +35,11 @@ Kotlin（MediaProjection/ImageReader/悬浮窗/ML Kit）
 ## 合规与风险
 只做「截屏→本地识别→本地计算→悬浮提示」；不注入游戏进程、不代操作、不联网。
 使用第三方工具存在账号风险，请自行评估；对局中如被询问请如实说明是攻略参考工具。
+
+## 维护（后续迭代）
+```bash
+scripts/gh.sh push    # 提交变更并推送 → Actions 自动构建
+scripts/gh.sh build   # 触发构建 + 轮询 + 下载新 APK 到 dist/app-debug.apk
+scripts/gh.sh status  # 查看最近一次构建状态
+```
+令牌存放在仓库外的 `/data/dsh/home/.gh_token_egg`（600 权限），脚本运行时读取，永不入库。
