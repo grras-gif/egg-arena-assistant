@@ -1,0 +1,3262 @@
+{
+  "鸡块妹": {
+    "classes": [
+      {
+        "name": "刺客",
+        "weight": 15
+      },
+      {
+        "name": "法师",
+        "weight": 6
+      },
+      {
+        "name": "战士",
+        "weight": 5
+      },
+      {
+        "name": "射手",
+        "weight": 5
+      },
+      {
+        "name": "坦克",
+        "weight": 4
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T0",
+        "weight": 2
+      },
+      {
+        "name": "T1",
+        "weight": 2
+      },
+      {
+        "name": "T2",
+        "weight": 1
+      },
+      {
+        "name": "T3",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "大运",
+        "weight": 18.5
+      },
+      {
+        "name": "蓄力重击",
+        "weight": 17.1
+      },
+      {
+        "name": "位移",
+        "weight": 9.6
+      },
+      {
+        "name": "暴击",
+        "weight": 7.9
+      },
+      {
+        "name": "攻击",
+        "weight": 7.6
+      },
+      {
+        "name": "百吨王",
+        "weight": 6
+      },
+      {
+        "name": "移速",
+        "weight": 5.5
+      },
+      {
+        "name": "隐身",
+        "weight": 5.5
+      },
+      {
+        "name": "治疗",
+        "weight": 5.1
+      },
+      {
+        "name": "沉默",
+        "weight": 5
+      },
+      {
+        "name": "肘击",
+        "weight": 4.6
+      },
+      {
+        "name": "减速",
+        "weight": 3.9
+      },
+      {
+        "name": "击退",
+        "weight": 3.7
+      },
+      {
+        "name": "物理",
+        "weight": 3
+      },
+      {
+        "name": "攻速",
+        "weight": 2.8
+      }
+    ],
+    "combos": []
+  },
+  "小蓝": {
+    "classes": [
+      {
+        "name": "法师",
+        "weight": 69
+      },
+      {
+        "name": "刺客",
+        "weight": 43
+      },
+      {
+        "name": "辅助",
+        "weight": 41
+      },
+      {
+        "name": "射手",
+        "weight": 40
+      },
+      {
+        "name": "坦克",
+        "weight": 29
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T2",
+        "weight": 20
+      },
+      {
+        "name": "T0",
+        "weight": 12
+      },
+      {
+        "name": "T1",
+        "weight": 8
+      },
+      {
+        "name": "T3",
+        "weight": 3
+      }
+    ],
+    "cards": [
+      {
+        "name": "冷却",
+        "weight": 80.2
+      },
+      {
+        "name": "攻击",
+        "weight": 51.4
+      },
+      {
+        "name": "暴击",
+        "weight": 43.7
+      },
+      {
+        "name": "隐身",
+        "weight": 41.5
+      },
+      {
+        "name": "盛大开场",
+        "weight": 29.5
+      },
+      {
+        "name": "吸血",
+        "weight": 23.7
+      },
+      {
+        "name": "位移",
+        "weight": 23.5
+      },
+      {
+        "name": "蓄力重击",
+        "weight": 23.2
+      },
+      {
+        "name": "生命",
+        "weight": 19.2
+      },
+      {
+        "name": "眩晕",
+        "weight": 18.3
+      },
+      {
+        "name": "大运",
+        "weight": 17.9
+      },
+      {
+        "name": "生机勃勃",
+        "weight": 15.1
+      },
+      {
+        "name": "法术",
+        "weight": 13.3
+      },
+      {
+        "name": "移速",
+        "weight": 12.9
+      },
+      {
+        "name": "穿透",
+        "weight": 12
+      }
+    ],
+    "combos": []
+  },
+  "大运": {
+    "classes": [
+      {
+        "name": "射手",
+        "weight": 11
+      },
+      {
+        "name": "辅助",
+        "weight": 7
+      },
+      {
+        "name": "肉盾",
+        "weight": 4
+      },
+      {
+        "name": "刺客",
+        "weight": 4
+      },
+      {
+        "name": "战士",
+        "weight": 4
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T0",
+        "weight": 1
+      },
+      {
+        "name": "T2",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "大运",
+        "weight": 322.1
+      },
+      {
+        "name": "百吨王",
+        "weight": 6.6
+      },
+      {
+        "name": "位移",
+        "weight": 4.8
+      },
+      {
+        "name": "生命",
+        "weight": 4.5
+      },
+      {
+        "name": "暴击",
+        "weight": 4.3
+      },
+      {
+        "name": "移速",
+        "weight": 4.1
+      },
+      {
+        "name": "冲锋",
+        "weight": 3.5
+      },
+      {
+        "name": "攻击",
+        "weight": 3.5
+      },
+      {
+        "name": "过肩摔",
+        "weight": 2.5
+      },
+      {
+        "name": "电磁炮",
+        "weight": 2.3
+      },
+      {
+        "name": "法术",
+        "weight": 2.3
+      },
+      {
+        "name": "眩晕",
+        "weight": 2
+      },
+      {
+        "name": "蓄力重击",
+        "weight": 2
+      },
+      {
+        "name": "生机勃勃",
+        "weight": 1.9
+      },
+      {
+        "name": "冷却",
+        "weight": 1.5
+      }
+    ],
+    "combos": []
+  },
+  "小粉": {
+    "classes": [
+      {
+        "name": "射手",
+        "weight": 53
+      },
+      {
+        "name": "辅助",
+        "weight": 35
+      },
+      {
+        "name": "法师",
+        "weight": 28
+      },
+      {
+        "name": "战士",
+        "weight": 23
+      },
+      {
+        "name": "刺客",
+        "weight": 21
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T1",
+        "weight": 13
+      },
+      {
+        "name": "T0",
+        "weight": 8
+      },
+      {
+        "name": "T2",
+        "weight": 2
+      },
+      {
+        "name": "T3",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "隐身",
+        "weight": 42.5
+      },
+      {
+        "name": "攻击",
+        "weight": 42.2
+      },
+      {
+        "name": "吸血",
+        "weight": 30
+      },
+      {
+        "name": "冷却",
+        "weight": 28.9
+      },
+      {
+        "name": "暴击",
+        "weight": 26.9
+      },
+      {
+        "name": "位移",
+        "weight": 22.8
+      },
+      {
+        "name": "攻速",
+        "weight": 22.5
+      },
+      {
+        "name": "蓄力重击",
+        "weight": 18
+      },
+      {
+        "name": "生命",
+        "weight": 11.3
+      },
+      {
+        "name": "物理",
+        "weight": 11.2
+      },
+      {
+        "name": "移速",
+        "weight": 10.6
+      },
+      {
+        "name": "治疗",
+        "weight": 8.7
+      },
+      {
+        "name": "大运",
+        "weight": 8.5
+      },
+      {
+        "name": "护壳",
+        "weight": 7.9
+      },
+      {
+        "name": "心衣",
+        "weight": 7.9
+      }
+    ],
+    "combos": []
+  },
+  "仓鼠": {
+    "classes": [
+      {
+        "name": "法师",
+        "weight": 13
+      },
+      {
+        "name": "射手",
+        "weight": 11
+      },
+      {
+        "name": "辅助",
+        "weight": 6
+      },
+      {
+        "name": "刺客",
+        "weight": 5
+      },
+      {
+        "name": "坦克",
+        "weight": 4
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T0",
+        "weight": 7
+      },
+      {
+        "name": "T1",
+        "weight": 2
+      },
+      {
+        "name": "T2",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "冷却",
+        "weight": 16.7
+      },
+      {
+        "name": "位移",
+        "weight": 11.4
+      },
+      {
+        "name": "暴击",
+        "weight": 10
+      },
+      {
+        "name": "减速",
+        "weight": 9.3
+      },
+      {
+        "name": "吸血",
+        "weight": 7.9
+      },
+      {
+        "name": "沉默",
+        "weight": 6.1
+      },
+      {
+        "name": "攻击",
+        "weight": 6.1
+      },
+      {
+        "name": "治疗",
+        "weight": 6
+      },
+      {
+        "name": "护壳",
+        "weight": 5
+      },
+      {
+        "name": "心衣",
+        "weight": 5
+      },
+      {
+        "name": "冰冻",
+        "weight": 4.1
+      },
+      {
+        "name": "物理",
+        "weight": 3.3
+      },
+      {
+        "name": "攻速",
+        "weight": 3
+      },
+      {
+        "name": "蓄力重击",
+        "weight": 3
+      },
+      {
+        "name": "突进",
+        "weight": 2.5
+      }
+    ],
+    "combos": []
+  },
+  "竹月": {
+    "classes": [
+      {
+        "name": "射手",
+        "weight": 7
+      },
+      {
+        "name": "法师",
+        "weight": 5
+      },
+      {
+        "name": "刺客",
+        "weight": 3
+      },
+      {
+        "name": "坦克",
+        "weight": 2
+      },
+      {
+        "name": "辅助",
+        "weight": 1
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T0",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "暴击",
+        "weight": 14
+      },
+      {
+        "name": "位移",
+        "weight": 7.8
+      },
+      {
+        "name": "大运",
+        "weight": 4.8
+      },
+      {
+        "name": "冷却",
+        "weight": 4.4
+      },
+      {
+        "name": "电磁炮",
+        "weight": 2
+      },
+      {
+        "name": "隐身",
+        "weight": 1.9
+      },
+      {
+        "name": "护盾",
+        "weight": 1.6
+      },
+      {
+        "name": "穿透",
+        "weight": 1.6
+      },
+      {
+        "name": "生命",
+        "weight": 1.6
+      },
+      {
+        "name": "攻击",
+        "weight": 1.3
+      },
+      {
+        "name": "法术",
+        "weight": 1
+      },
+      {
+        "name": "盛大开场",
+        "weight": 1
+      },
+      {
+        "name": "屏障",
+        "weight": 1
+      }
+    ],
+    "combos": []
+  },
+  "蛋小绿": {
+    "classes": [
+      {
+        "name": "辅助",
+        "weight": 3
+      },
+      {
+        "name": "射手",
+        "weight": 1
+      },
+      {
+        "name": "肉盾",
+        "weight": 1
+      },
+      {
+        "name": "坦克",
+        "weight": 1
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T2",
+        "weight": 2
+      }
+    ],
+    "cards": [
+      {
+        "name": "大运",
+        "weight": 4.5
+      },
+      {
+        "name": "治疗",
+        "weight": 2
+      },
+      {
+        "name": "冷却",
+        "weight": 2
+      },
+      {
+        "name": "眩晕",
+        "weight": 1.3
+      },
+      {
+        "name": "攻击",
+        "weight": 1.3
+      },
+      {
+        "name": "变羊",
+        "weight": 1
+      },
+      {
+        "name": "隐身",
+        "weight": 1
+      }
+    ],
+    "combos": []
+  },
+  "小红": {
+    "classes": [
+      {
+        "name": "射手",
+        "weight": 21
+      },
+      {
+        "name": "法师",
+        "weight": 15
+      },
+      {
+        "name": "战士",
+        "weight": 12
+      },
+      {
+        "name": "辅助",
+        "weight": 10
+      },
+      {
+        "name": "肉盾",
+        "weight": 4
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T0",
+        "weight": 10
+      },
+      {
+        "name": "T2",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "冷却",
+        "weight": 19.5
+      },
+      {
+        "name": "攻击",
+        "weight": 14.6
+      },
+      {
+        "name": "吸血",
+        "weight": 14.5
+      },
+      {
+        "name": "位移",
+        "weight": 14.4
+      },
+      {
+        "name": "大运",
+        "weight": 13.8
+      },
+      {
+        "name": "隐身",
+        "weight": 11
+      },
+      {
+        "name": "生命",
+        "weight": 10.1
+      },
+      {
+        "name": "眩晕",
+        "weight": 9.9
+      },
+      {
+        "name": "护盾",
+        "weight": 9.1
+      },
+      {
+        "name": "复活",
+        "weight": 6.6
+      },
+      {
+        "name": "上挑",
+        "weight": 6
+      },
+      {
+        "name": "攻速",
+        "weight": 5.1
+      },
+      {
+        "name": "物理",
+        "weight": 4.9
+      },
+      {
+        "name": "击飞",
+        "weight": 4.9
+      },
+      {
+        "name": "飞刀",
+        "weight": 4
+      }
+    ],
+    "combos": []
+  },
+  "小绿": {
+    "classes": [
+      {
+        "name": "辅助",
+        "weight": 79
+      },
+      {
+        "name": "法师",
+        "weight": 35
+      },
+      {
+        "name": "射手",
+        "weight": 28
+      },
+      {
+        "name": "刺客",
+        "weight": 23
+      },
+      {
+        "name": "战士",
+        "weight": 18
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T1",
+        "weight": 6
+      },
+      {
+        "name": "T0",
+        "weight": 5
+      },
+      {
+        "name": "T2",
+        "weight": 1
+      },
+      {
+        "name": "T3",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "冷却",
+        "weight": 48.1
+      },
+      {
+        "name": "攻击",
+        "weight": 36.8
+      },
+      {
+        "name": "隐身",
+        "weight": 26.7
+      },
+      {
+        "name": "生命",
+        "weight": 26.6
+      },
+      {
+        "name": "暴击",
+        "weight": 18.8
+      },
+      {
+        "name": "治疗",
+        "weight": 17.1
+      },
+      {
+        "name": "生机勃勃",
+        "weight": 16.5
+      },
+      {
+        "name": "吸血",
+        "weight": 16.4
+      },
+      {
+        "name": "大运",
+        "weight": 13.8
+      },
+      {
+        "name": "位移",
+        "weight": 11.1
+      },
+      {
+        "name": "蓄力重击",
+        "weight": 10.8
+      },
+      {
+        "name": "过肩摔",
+        "weight": 8.6
+      },
+      {
+        "name": "盛大开场",
+        "weight": 8.5
+      },
+      {
+        "name": "护壳",
+        "weight": 6.6
+      },
+      {
+        "name": "眩晕",
+        "weight": 6.2
+      }
+    ],
+    "combos": []
+  },
+  "饶舌": {
+    "classes": [
+      {
+        "name": "法师",
+        "weight": 14
+      },
+      {
+        "name": "射手",
+        "weight": 13
+      },
+      {
+        "name": "辅助",
+        "weight": 9
+      },
+      {
+        "name": "坦克",
+        "weight": 8
+      },
+      {
+        "name": "肉盾",
+        "weight": 6
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T0",
+        "weight": 14
+      },
+      {
+        "name": "T2",
+        "weight": 4
+      },
+      {
+        "name": "T3",
+        "weight": 2
+      },
+      {
+        "name": "T1",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "冷却",
+        "weight": 33
+      },
+      {
+        "name": "隐身",
+        "weight": 14.2
+      },
+      {
+        "name": "大运",
+        "weight": 13.4
+      },
+      {
+        "name": "攻击",
+        "weight": 11.4
+      },
+      {
+        "name": "暴击",
+        "weight": 9.5
+      },
+      {
+        "name": "吸血",
+        "weight": 8.2
+      },
+      {
+        "name": "位移",
+        "weight": 8.2
+      },
+      {
+        "name": "治疗",
+        "weight": 6.9
+      },
+      {
+        "name": "生机勃勃",
+        "weight": 6.3
+      },
+      {
+        "name": "蓄力重击",
+        "weight": 6.3
+      },
+      {
+        "name": "攻速",
+        "weight": 5
+      },
+      {
+        "name": "加速",
+        "weight": 3.8
+      },
+      {
+        "name": "穿透",
+        "weight": 3.1
+      },
+      {
+        "name": "弱点研究",
+        "weight": 3
+      },
+      {
+        "name": "护壳",
+        "weight": 3
+      }
+    ],
+    "combos": []
+  },
+  "失心熊": {
+    "classes": [
+      {
+        "name": "辅助",
+        "weight": 17
+      },
+      {
+        "name": "射手",
+        "weight": 9
+      },
+      {
+        "name": "法师",
+        "weight": 6
+      },
+      {
+        "name": "战士",
+        "weight": 6
+      },
+      {
+        "name": "肉盾",
+        "weight": 5
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T3",
+        "weight": 2
+      },
+      {
+        "name": "T1",
+        "weight": 2
+      },
+      {
+        "name": "T2",
+        "weight": 1
+      },
+      {
+        "name": "T0",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "冷却",
+        "weight": 20.3
+      },
+      {
+        "name": "吸血",
+        "weight": 11.8
+      },
+      {
+        "name": "隐身",
+        "weight": 10.4
+      },
+      {
+        "name": "暴击",
+        "weight": 7.3
+      },
+      {
+        "name": "位移",
+        "weight": 7
+      },
+      {
+        "name": "攻击",
+        "weight": 5.6
+      },
+      {
+        "name": "治疗",
+        "weight": 5.1
+      },
+      {
+        "name": "护壳",
+        "weight": 4.7
+      },
+      {
+        "name": "过肩摔",
+        "weight": 4.6
+      },
+      {
+        "name": "生机勃勃",
+        "weight": 3.7
+      },
+      {
+        "name": "大运",
+        "weight": 3.5
+      },
+      {
+        "name": "生命",
+        "weight": 3.3
+      },
+      {
+        "name": "心衣",
+        "weight": 3
+      },
+      {
+        "name": "攻速",
+        "weight": 3
+      },
+      {
+        "name": "神符",
+        "weight": 2.7
+      }
+    ],
+    "combos": []
+  },
+  "红绿灯": {
+    "classes": [
+      {
+        "name": "射手",
+        "weight": 6
+      },
+      {
+        "name": "辅助",
+        "weight": 4
+      },
+      {
+        "name": "刺客",
+        "weight": 2
+      },
+      {
+        "name": "肉盾",
+        "weight": 1
+      },
+      {
+        "name": "法师",
+        "weight": 1
+      }
+    ],
+    "tiers": [],
+    "cards": [
+      {
+        "name": "大运",
+        "weight": 8.5
+      },
+      {
+        "name": "位移",
+        "weight": 2.8
+      },
+      {
+        "name": "冷却",
+        "weight": 2.1
+      },
+      {
+        "name": "眩晕",
+        "weight": 2
+      },
+      {
+        "name": "物理",
+        "weight": 1
+      }
+    ],
+    "combos": []
+  },
+  "绿灯": {
+    "classes": [
+      {
+        "name": "射手",
+        "weight": 6
+      },
+      {
+        "name": "辅助",
+        "weight": 5
+      },
+      {
+        "name": "刺客",
+        "weight": 2
+      },
+      {
+        "name": "肉盾",
+        "weight": 1
+      },
+      {
+        "name": "法师",
+        "weight": 1
+      }
+    ],
+    "tiers": [],
+    "cards": [
+      {
+        "name": "大运",
+        "weight": 8.5
+      },
+      {
+        "name": "位移",
+        "weight": 2.8
+      },
+      {
+        "name": "冷却",
+        "weight": 2.1
+      },
+      {
+        "name": "眩晕",
+        "weight": 2
+      },
+      {
+        "name": "物理",
+        "weight": 1
+      }
+    ],
+    "combos": []
+  },
+  "小黑": {
+    "classes": [
+      {
+        "name": "刺客",
+        "weight": 72
+      },
+      {
+        "name": "射手",
+        "weight": 47
+      },
+      {
+        "name": "法师",
+        "weight": 40
+      },
+      {
+        "name": "辅助",
+        "weight": 32
+      },
+      {
+        "name": "战士",
+        "weight": 18
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T0",
+        "weight": 32
+      },
+      {
+        "name": "T1",
+        "weight": 7
+      },
+      {
+        "name": "T3",
+        "weight": 1
+      },
+      {
+        "name": "T2",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "隐身",
+        "weight": 268.7
+      },
+      {
+        "name": "冷却",
+        "weight": 75.5
+      },
+      {
+        "name": "蓄力重击",
+        "weight": 74.2
+      },
+      {
+        "name": "攻击",
+        "weight": 61.4
+      },
+      {
+        "name": "暴击",
+        "weight": 60.9
+      },
+      {
+        "name": "飘忽不定",
+        "weight": 40.2
+      },
+      {
+        "name": "盛大开场",
+        "weight": 34.1
+      },
+      {
+        "name": "吸血",
+        "weight": 25.6
+      },
+      {
+        "name": "生命",
+        "weight": 23.4
+      },
+      {
+        "name": "生机勃勃",
+        "weight": 23.4
+      },
+      {
+        "name": "位移",
+        "weight": 20.9
+      },
+      {
+        "name": "移速",
+        "weight": 20.5
+      },
+      {
+        "name": "攻速",
+        "weight": 17.3
+      },
+      {
+        "name": "眩晕",
+        "weight": 17.2
+      },
+      {
+        "name": "护壳",
+        "weight": 12.4
+      }
+    ],
+    "combos": []
+  },
+  "魔鬼蛋": {
+    "classes": [
+      {
+        "name": "辅助",
+        "weight": 20
+      },
+      {
+        "name": "坦克",
+        "weight": 18
+      },
+      {
+        "name": "射手",
+        "weight": 17
+      },
+      {
+        "name": "战士",
+        "weight": 11
+      },
+      {
+        "name": "肉盾",
+        "weight": 10
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T3",
+        "weight": 2
+      },
+      {
+        "name": "T2",
+        "weight": 2
+      },
+      {
+        "name": "T1",
+        "weight": 2
+      },
+      {
+        "name": "T0",
+        "weight": 2
+      }
+    ],
+    "cards": [
+      {
+        "name": "冷却",
+        "weight": 34.5
+      },
+      {
+        "name": "攻击",
+        "weight": 32.5
+      },
+      {
+        "name": "隐身",
+        "weight": 32.4
+      },
+      {
+        "name": "过肩摔",
+        "weight": 27.5
+      },
+      {
+        "name": "生命",
+        "weight": 23.4
+      },
+      {
+        "name": "冲锋",
+        "weight": 14.8
+      },
+      {
+        "name": "暴击",
+        "weight": 14.5
+      },
+      {
+        "name": "生机勃勃",
+        "weight": 13.4
+      },
+      {
+        "name": "护壳",
+        "weight": 12.2
+      },
+      {
+        "name": "吸血",
+        "weight": 12
+      },
+      {
+        "name": "心衣",
+        "weight": 10.5
+      },
+      {
+        "name": "物理",
+        "weight": 9.9
+      },
+      {
+        "name": "治疗",
+        "weight": 9.1
+      },
+      {
+        "name": "眩晕",
+        "weight": 9
+      },
+      {
+        "name": "位移",
+        "weight": 8.6
+      }
+    ],
+    "combos": []
+  },
+  "仔仔熊": {
+    "classes": [
+      {
+        "name": "辅助",
+        "weight": 16
+      },
+      {
+        "name": "坦克",
+        "weight": 4
+      },
+      {
+        "name": "射手",
+        "weight": 4
+      },
+      {
+        "name": "法师",
+        "weight": 4
+      },
+      {
+        "name": "肉盾",
+        "weight": 3
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T1",
+        "weight": 2
+      },
+      {
+        "name": "T3",
+        "weight": 1
+      },
+      {
+        "name": "T0",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "冷却",
+        "weight": 12.5
+      },
+      {
+        "name": "攻击",
+        "weight": 10.2
+      },
+      {
+        "name": "生命",
+        "weight": 7.2
+      },
+      {
+        "name": "礼物",
+        "weight": 4.6
+      },
+      {
+        "name": "移速",
+        "weight": 4.6
+      },
+      {
+        "name": "治疗",
+        "weight": 3.6
+      },
+      {
+        "name": "隐身",
+        "weight": 3.6
+      },
+      {
+        "name": "暴击",
+        "weight": 3.3
+      },
+      {
+        "name": "法术",
+        "weight": 2.9
+      },
+      {
+        "name": "神符",
+        "weight": 2.7
+      },
+      {
+        "name": "减速",
+        "weight": 2.3
+      },
+      {
+        "name": "加速",
+        "weight": 2.3
+      },
+      {
+        "name": "大运",
+        "weight": 2
+      },
+      {
+        "name": "生机勃勃",
+        "weight": 2
+      },
+      {
+        "name": "护盾",
+        "weight": 2
+      }
+    ],
+    "combos": []
+  },
+  "僵尸博士": {
+    "classes": [
+      {
+        "name": "肉盾",
+        "weight": 7
+      },
+      {
+        "name": "坦克",
+        "weight": 4
+      },
+      {
+        "name": "辅助",
+        "weight": 3
+      },
+      {
+        "name": "战士",
+        "weight": 3
+      },
+      {
+        "name": "法师",
+        "weight": 2
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T0",
+        "weight": 2
+      }
+    ],
+    "cards": [
+      {
+        "name": "攻击",
+        "weight": 9.9
+      },
+      {
+        "name": "隐身",
+        "weight": 8.2
+      },
+      {
+        "name": "冷却",
+        "weight": 7.2
+      },
+      {
+        "name": "神符",
+        "weight": 5.7
+      },
+      {
+        "name": "生命",
+        "weight": 5
+      },
+      {
+        "name": "吸血",
+        "weight": 4.3
+      },
+      {
+        "name": "大运",
+        "weight": 4
+      },
+      {
+        "name": "移速",
+        "weight": 3.5
+      },
+      {
+        "name": "加速",
+        "weight": 3.2
+      },
+      {
+        "name": "治疗",
+        "weight": 3
+      },
+      {
+        "name": "中毒",
+        "weight": 2.7
+      },
+      {
+        "name": "减速",
+        "weight": 2.5
+      },
+      {
+        "name": "位移",
+        "weight": 2
+      },
+      {
+        "name": "肘击",
+        "weight": 1.6
+      },
+      {
+        "name": "护盾",
+        "weight": 1.5
+      }
+    ],
+    "combos": []
+  },
+  "矿工": {
+    "classes": [
+      {
+        "name": "射手",
+        "weight": 8
+      },
+      {
+        "name": "辅助",
+        "weight": 5
+      },
+      {
+        "name": "肉盾",
+        "weight": 4
+      },
+      {
+        "name": "法师",
+        "weight": 4
+      },
+      {
+        "name": "刺客",
+        "weight": 4
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T2",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "攻击",
+        "weight": 6
+      },
+      {
+        "name": "治疗",
+        "weight": 5.3
+      },
+      {
+        "name": "吸血",
+        "weight": 3
+      },
+      {
+        "name": "位移",
+        "weight": 2.8
+      },
+      {
+        "name": "大运",
+        "weight": 2
+      },
+      {
+        "name": "生命",
+        "weight": 2
+      },
+      {
+        "name": "百吨王",
+        "weight": 2
+      },
+      {
+        "name": "蓄力重击",
+        "weight": 1.5
+      }
+    ],
+    "combos": []
+  },
+  "极光女神": {
+    "classes": [
+      {
+        "name": "法师",
+        "weight": 4
+      },
+      {
+        "name": "射手",
+        "weight": 3
+      },
+      {
+        "name": "辅助",
+        "weight": 2
+      },
+      {
+        "name": "坦克",
+        "weight": 1
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T2",
+        "weight": 1
+      },
+      {
+        "name": "T3",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "冷却",
+        "weight": 12.5
+      },
+      {
+        "name": "生机勃勃",
+        "weight": 9.2
+      },
+      {
+        "name": "生命",
+        "weight": 5.6
+      },
+      {
+        "name": "隐身",
+        "weight": 5.2
+      },
+      {
+        "name": "眩晕",
+        "weight": 5.1
+      },
+      {
+        "name": "冰冻",
+        "weight": 5.1
+      },
+      {
+        "name": "攻击",
+        "weight": 4.4
+      },
+      {
+        "name": "攻速",
+        "weight": 4
+      },
+      {
+        "name": "减速",
+        "weight": 3.3
+      },
+      {
+        "name": "蓄力重击",
+        "weight": 3
+      },
+      {
+        "name": "弱点研究",
+        "weight": 3
+      },
+      {
+        "name": "护壳",
+        "weight": 3
+      },
+      {
+        "name": "心衣",
+        "weight": 3
+      },
+      {
+        "name": "冲锋",
+        "weight": 3
+      },
+      {
+        "name": "暴击",
+        "weight": 3
+      }
+    ],
+    "combos": []
+  },
+  "小黄": {
+    "classes": [
+      {
+        "name": "射手",
+        "weight": 38
+      },
+      {
+        "name": "辅助",
+        "weight": 31
+      },
+      {
+        "name": "战士",
+        "weight": 30
+      },
+      {
+        "name": "法师",
+        "weight": 29
+      },
+      {
+        "name": "坦克",
+        "weight": 22
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T0",
+        "weight": 7
+      },
+      {
+        "name": "T1",
+        "weight": 5
+      },
+      {
+        "name": "T2",
+        "weight": 2
+      },
+      {
+        "name": "T3",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "大运",
+        "weight": 67.3
+      },
+      {
+        "name": "冷却",
+        "weight": 44.7
+      },
+      {
+        "name": "攻击",
+        "weight": 31.8
+      },
+      {
+        "name": "生机勃勃",
+        "weight": 27.2
+      },
+      {
+        "name": "隐身",
+        "weight": 20.3
+      },
+      {
+        "name": "吸血",
+        "weight": 15.1
+      },
+      {
+        "name": "暴击",
+        "weight": 14.6
+      },
+      {
+        "name": "百吨王",
+        "weight": 14.6
+      },
+      {
+        "name": "物理",
+        "weight": 13.5
+      },
+      {
+        "name": "护壳",
+        "weight": 13.1
+      },
+      {
+        "name": "心衣",
+        "weight": 13.1
+      },
+      {
+        "name": "过肩摔",
+        "weight": 13
+      },
+      {
+        "name": "移速",
+        "weight": 12.9
+      },
+      {
+        "name": "生命",
+        "weight": 12.6
+      },
+      {
+        "name": "治疗",
+        "weight": 10.9
+      }
+    ],
+    "combos": []
+  },
+  "仙人掌": {
+    "classes": [
+      {
+        "name": "射手",
+        "weight": 32
+      },
+      {
+        "name": "法师",
+        "weight": 9
+      },
+      {
+        "name": "坦克",
+        "weight": 8
+      },
+      {
+        "name": "辅助",
+        "weight": 8
+      },
+      {
+        "name": "刺客",
+        "weight": 6
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T1",
+        "weight": 3
+      },
+      {
+        "name": "T2",
+        "weight": 1
+      },
+      {
+        "name": "T0",
+        "weight": 1
+      },
+      {
+        "name": "T3",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "蓄力重击",
+        "weight": 34.3
+      },
+      {
+        "name": "吸血",
+        "weight": 26.3
+      },
+      {
+        "name": "暴击",
+        "weight": 24.9
+      },
+      {
+        "name": "冷却",
+        "weight": 14.7
+      },
+      {
+        "name": "攻击",
+        "weight": 14
+      },
+      {
+        "name": "位移",
+        "weight": 12.5
+      },
+      {
+        "name": "隐身",
+        "weight": 11.2
+      },
+      {
+        "name": "眩晕",
+        "weight": 11.1
+      },
+      {
+        "name": "攻速",
+        "weight": 8
+      },
+      {
+        "name": "减速",
+        "weight": 6.1
+      },
+      {
+        "name": "生机勃勃",
+        "weight": 4.6
+      },
+      {
+        "name": "生命",
+        "weight": 4.6
+      },
+      {
+        "name": "大运",
+        "weight": 4
+      },
+      {
+        "name": "物理",
+        "weight": 3.5
+      },
+      {
+        "name": "弱点研究",
+        "weight": 3
+      }
+    ],
+    "combos": [
+      {
+        "name": "仙人掌先放二→跳很好躲",
+        "weight": 1
+      }
+    ]
+  },
+  "大祭司": {
+    "classes": [
+      {
+        "name": "肉盾",
+        "weight": 5
+      },
+      {
+        "name": "射手",
+        "weight": 3
+      },
+      {
+        "name": "战士",
+        "weight": 2
+      },
+      {
+        "name": "法师",
+        "weight": 2
+      },
+      {
+        "name": "辅助",
+        "weight": 2
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T0",
+        "weight": 5
+      }
+    ],
+    "cards": [
+      {
+        "name": "位移",
+        "weight": 3.3
+      },
+      {
+        "name": "眩晕",
+        "weight": 2.5
+      },
+      {
+        "name": "大运",
+        "weight": 2
+      },
+      {
+        "name": "冷却",
+        "weight": 2
+      },
+      {
+        "name": "过肩摔",
+        "weight": 2
+      },
+      {
+        "name": "冲锋",
+        "weight": 2
+      },
+      {
+        "name": "隐身",
+        "weight": 1.5
+      },
+      {
+        "name": "攻击",
+        "weight": 1.5
+      },
+      {
+        "name": "暴击",
+        "weight": 1
+      },
+      {
+        "name": "治疗",
+        "weight": 1
+      },
+      {
+        "name": "生机勃勃",
+        "weight": 1
+      }
+    ],
+    "combos": []
+  },
+  "黑拳": {
+    "classes": [
+      {
+        "name": "射手",
+        "weight": 13
+      },
+      {
+        "name": "战士",
+        "weight": 11
+      },
+      {
+        "name": "法师",
+        "weight": 9
+      },
+      {
+        "name": "坦克",
+        "weight": 2
+      },
+      {
+        "name": "肉盾",
+        "weight": 2
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T0",
+        "weight": 4
+      }
+    ],
+    "cards": [
+      {
+        "name": "攻击",
+        "weight": 17.3
+      },
+      {
+        "name": "冷却",
+        "weight": 16.9
+      },
+      {
+        "name": "位移",
+        "weight": 13.2
+      },
+      {
+        "name": "隐身",
+        "weight": 11.7
+      },
+      {
+        "name": "暴击",
+        "weight": 7
+      },
+      {
+        "name": "穿透",
+        "weight": 6.4
+      },
+      {
+        "name": "神符",
+        "weight": 6.1
+      },
+      {
+        "name": "蓄力重击",
+        "weight": 5.5
+      },
+      {
+        "name": "生机勃勃",
+        "weight": 5.4
+      },
+      {
+        "name": "吸血",
+        "weight": 5.4
+      },
+      {
+        "name": "护盾",
+        "weight": 5.3
+      },
+      {
+        "name": "飞刀",
+        "weight": 5.3
+      },
+      {
+        "name": "治疗",
+        "weight": 4.8
+      },
+      {
+        "name": "加速",
+        "weight": 3.1
+      },
+      {
+        "name": "大运",
+        "weight": 3
+      }
+    ],
+    "combos": [
+      {
+        "name": "能使用→是猎人只能使用",
+        "weight": 1
+      }
+    ]
+  },
+  "波波": {
+    "classes": [
+      {
+        "name": "肉盾",
+        "weight": 2
+      },
+      {
+        "name": "坦克",
+        "weight": 1
+      },
+      {
+        "name": "辅助",
+        "weight": 1
+      }
+    ],
+    "tiers": [],
+    "cards": [
+      {
+        "name": "盛大开场",
+        "weight": 25.1
+      },
+      {
+        "name": "冷却",
+        "weight": 20.2
+      },
+      {
+        "name": "干扰器",
+        "weight": 5.8
+      },
+      {
+        "name": "暴击",
+        "weight": 5
+      },
+      {
+        "name": "蓄力重击",
+        "weight": 4.5
+      },
+      {
+        "name": "隐身",
+        "weight": 3.3
+      },
+      {
+        "name": "超能激光",
+        "weight": 3.3
+      },
+      {
+        "name": "攻击",
+        "weight": 3
+      },
+      {
+        "name": "生机勃勃",
+        "weight": 2
+      },
+      {
+        "name": "移速",
+        "weight": 2
+      },
+      {
+        "name": "吸血",
+        "weight": 1.3
+      },
+      {
+        "name": "重型坦克",
+        "weight": 1
+      },
+      {
+        "name": "神符",
+        "weight": 1
+      },
+      {
+        "name": "大运",
+        "weight": 1
+      },
+      {
+        "name": "法术",
+        "weight": 1
+      }
+    ],
+    "combos": []
+  },
+  "蛋小红": {
+    "classes": [
+      {
+        "name": "法师",
+        "weight": 4
+      },
+      {
+        "name": "战士",
+        "weight": 3
+      },
+      {
+        "name": "肉盾",
+        "weight": 1
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T0",
+        "weight": 4
+      }
+    ],
+    "cards": [
+      {
+        "name": "攻击",
+        "weight": 2
+      },
+      {
+        "name": "穿透",
+        "weight": 2
+      },
+      {
+        "name": "吸血",
+        "weight": 1.6
+      },
+      {
+        "name": "冰冻",
+        "weight": 1
+      },
+      {
+        "name": "暴击",
+        "weight": 1
+      },
+      {
+        "name": "物理",
+        "weight": 1
+      },
+      {
+        "name": "眩晕",
+        "weight": 1
+      }
+    ],
+    "combos": []
+  },
+  "天使": {
+    "classes": [
+      {
+        "name": "刺客",
+        "weight": 2
+      },
+      {
+        "name": "肉盾",
+        "weight": 2
+      }
+    ],
+    "tiers": [],
+    "cards": [
+      {
+        "name": "肘击",
+        "weight": 2
+      }
+    ],
+    "combos": []
+  },
+  "林野": {
+    "classes": [
+      {
+        "name": "射手",
+        "weight": 4
+      },
+      {
+        "name": "战士",
+        "weight": 1
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T0",
+        "weight": 1
+      }
+    ],
+    "cards": [],
+    "combos": []
+  },
+  "蛋小黑": {
+    "classes": [
+      {
+        "name": "刺客",
+        "weight": 4
+      },
+      {
+        "name": "辅助",
+        "weight": 1
+      },
+      {
+        "name": "坦克",
+        "weight": 1
+      },
+      {
+        "name": "肉盾",
+        "weight": 1
+      },
+      {
+        "name": "射手",
+        "weight": 1
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T0",
+        "weight": 4
+      },
+      {
+        "name": "T1",
+        "weight": 1
+      },
+      {
+        "name": "T2",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "隐身",
+        "weight": 10.8
+      },
+      {
+        "name": "攻击",
+        "weight": 6.6
+      },
+      {
+        "name": "蓄力重击",
+        "weight": 4
+      },
+      {
+        "name": "吸血",
+        "weight": 3.3
+      },
+      {
+        "name": "飘忽不定",
+        "weight": 2.3
+      },
+      {
+        "name": "暴击",
+        "weight": 2
+      },
+      {
+        "name": "攻速",
+        "weight": 1.8
+      },
+      {
+        "name": "移速",
+        "weight": 1.8
+      },
+      {
+        "name": "法术",
+        "weight": 1.8
+      },
+      {
+        "name": "冷却",
+        "weight": 1.5
+      },
+      {
+        "name": "护壳",
+        "weight": 1.3
+      },
+      {
+        "name": "生命",
+        "weight": 1.3
+      },
+      {
+        "name": "盛大开场",
+        "weight": 1
+      }
+    ],
+    "combos": []
+  },
+  "蛋小粉": {
+    "classes": [
+      {
+        "name": "射手",
+        "weight": 4
+      },
+      {
+        "name": "辅助",
+        "weight": 1
+      },
+      {
+        "name": "刺客",
+        "weight": 1
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T0",
+        "weight": 2
+      },
+      {
+        "name": "T2",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "攻击",
+        "weight": 6.3
+      },
+      {
+        "name": "隐身",
+        "weight": 3.3
+      },
+      {
+        "name": "眩晕",
+        "weight": 2
+      },
+      {
+        "name": "蓄力重击",
+        "weight": 2
+      },
+      {
+        "name": "位移",
+        "weight": 2
+      },
+      {
+        "name": "物理",
+        "weight": 2
+      }
+    ],
+    "combos": []
+  },
+  "宁红夜": {
+    "classes": [
+      {
+        "name": "刺客",
+        "weight": 6
+      },
+      {
+        "name": "战士",
+        "weight": 5
+      },
+      {
+        "name": "法师",
+        "weight": 4
+      },
+      {
+        "name": "射手",
+        "weight": 4
+      },
+      {
+        "name": "辅助",
+        "weight": 3
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T3",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "沉默",
+        "weight": 8.1
+      },
+      {
+        "name": "吸血",
+        "weight": 5.8
+      },
+      {
+        "name": "生命",
+        "weight": 4.5
+      },
+      {
+        "name": "冷却",
+        "weight": 4.2
+      },
+      {
+        "name": "眩晕",
+        "weight": 3.9
+      },
+      {
+        "name": "位移",
+        "weight": 3.9
+      },
+      {
+        "name": "过肩摔",
+        "weight": 3.6
+      },
+      {
+        "name": "移速",
+        "weight": 2.9
+      },
+      {
+        "name": "减速",
+        "weight": 2.1
+      },
+      {
+        "name": "冰冻",
+        "weight": 2.1
+      },
+      {
+        "name": "暴击",
+        "weight": 2.1
+      },
+      {
+        "name": "冲锋",
+        "weight": 2
+      },
+      {
+        "name": "超能激光",
+        "weight": 2
+      },
+      {
+        "name": "坚韧起源",
+        "weight": 1.6
+      },
+      {
+        "name": "法强",
+        "weight": 1.6
+      }
+    ],
+    "combos": []
+  },
+  "格蕾": {
+    "classes": [
+      {
+        "name": "法师",
+        "weight": 7
+      },
+      {
+        "name": "刺客",
+        "weight": 4
+      },
+      {
+        "name": "战士",
+        "weight": 2
+      },
+      {
+        "name": "射手",
+        "weight": 1
+      }
+    ],
+    "tiers": [],
+    "cards": [
+      {
+        "name": "生机勃勃",
+        "weight": 1.7
+      },
+      {
+        "name": "复活",
+        "weight": 1
+      }
+    ],
+    "combos": []
+  },
+  "葫芦娃": {
+    "classes": [
+      {
+        "name": "辅助",
+        "weight": 6
+      },
+      {
+        "name": "射手",
+        "weight": 5
+      },
+      {
+        "name": "法师",
+        "weight": 1
+      }
+    ],
+    "tiers": [],
+    "cards": [
+      {
+        "name": "位移",
+        "weight": 4.5
+      },
+      {
+        "name": "冷却",
+        "weight": 3.9
+      },
+      {
+        "name": "攻击",
+        "weight": 3.2
+      },
+      {
+        "name": "减速",
+        "weight": 2.2
+      },
+      {
+        "name": "隐身",
+        "weight": 1.3
+      },
+      {
+        "name": "屏障",
+        "weight": 1
+      },
+      {
+        "name": "护盾",
+        "weight": 1
+      },
+      {
+        "name": "暴击",
+        "weight": 1
+      },
+      {
+        "name": "攻速",
+        "weight": 1
+      },
+      {
+        "name": "物理",
+        "weight": 1
+      },
+      {
+        "name": "移速",
+        "weight": 1
+      }
+    ],
+    "combos": []
+  },
+  "苏": {
+    "classes": [
+      {
+        "name": "辅助",
+        "weight": 3
+      },
+      {
+        "name": "射手",
+        "weight": 3
+      },
+      {
+        "name": "战士",
+        "weight": 2
+      },
+      {
+        "name": "法师",
+        "weight": 2
+      },
+      {
+        "name": "刺客",
+        "weight": 2
+      }
+    ],
+    "tiers": [],
+    "cards": [
+      {
+        "name": "生机勃勃",
+        "weight": 2.5
+      },
+      {
+        "name": "大运",
+        "weight": 2
+      },
+      {
+        "name": "坚韧起源",
+        "weight": 1.5
+      },
+      {
+        "name": "护壳",
+        "weight": 1.5
+      },
+      {
+        "name": "心衣",
+        "weight": 1.5
+      },
+      {
+        "name": "冷却",
+        "weight": 1.5
+      },
+      {
+        "name": "隐身",
+        "weight": 1
+      },
+      {
+        "name": "生命",
+        "weight": 1
+      }
+    ],
+    "combos": []
+  },
+  "弹弹": {
+    "classes": [
+      {
+        "name": "射手",
+        "weight": 1
+      },
+      {
+        "name": "刺客",
+        "weight": 1
+      }
+    ],
+    "tiers": [],
+    "cards": [
+      {
+        "name": "闪现",
+        "weight": 1.7
+      },
+      {
+        "name": "暴击",
+        "weight": 1.3
+      },
+      {
+        "name": "灼烧",
+        "weight": 1.3
+      }
+    ],
+    "combos": []
+  },
+  "七娃": {
+    "classes": [
+      {
+        "name": "射手",
+        "weight": 4
+      },
+      {
+        "name": "辅助",
+        "weight": 3
+      }
+    ],
+    "tiers": [],
+    "cards": [
+      {
+        "name": "冷却",
+        "weight": 2.1
+      },
+      {
+        "name": "隐身",
+        "weight": 2
+      },
+      {
+        "name": "神符",
+        "weight": 1.3
+      },
+      {
+        "name": "攻击",
+        "weight": 1.3
+      },
+      {
+        "name": "位移",
+        "weight": 1
+      },
+      {
+        "name": "魅惑",
+        "weight": 1
+      }
+    ],
+    "combos": []
+  },
+  "幽灵": {
+    "classes": [
+      {
+        "name": "射手",
+        "weight": 2
+      },
+      {
+        "name": "法师",
+        "weight": 1
+      },
+      {
+        "name": "刺客",
+        "weight": 1
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T3",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "攻击",
+        "weight": 7.3
+      },
+      {
+        "name": "冷却",
+        "weight": 4.9
+      },
+      {
+        "name": "吸血",
+        "weight": 3.9
+      },
+      {
+        "name": "生命",
+        "weight": 1
+      },
+      {
+        "name": "攻速",
+        "weight": 1
+      },
+      {
+        "name": "加速",
+        "weight": 1
+      }
+    ],
+    "combos": []
+  },
+  "蘑菇": {
+    "classes": [
+      {
+        "name": "射手",
+        "weight": 2
+      },
+      {
+        "name": "法师",
+        "weight": 1
+      },
+      {
+        "name": "战士",
+        "weight": 1
+      },
+      {
+        "name": "肉盾",
+        "weight": 1
+      }
+    ],
+    "tiers": [],
+    "cards": [
+      {
+        "name": "盛大开场",
+        "weight": 2.3
+      },
+      {
+        "name": "冰心战甲",
+        "weight": 2
+      },
+      {
+        "name": "碾压者手甲",
+        "weight": 2
+      },
+      {
+        "name": "肘击",
+        "weight": 2
+      },
+      {
+        "name": "攻击",
+        "weight": 1.3
+      },
+      {
+        "name": "冷却",
+        "weight": 1
+      },
+      {
+        "name": "大运",
+        "weight": 1
+      },
+      {
+        "name": "神符",
+        "weight": 1
+      },
+      {
+        "name": "暴击",
+        "weight": 1
+      }
+    ],
+    "combos": []
+  },
+  "蛋小蓝": {
+    "classes": [
+      {
+        "name": "法师",
+        "weight": 3
+      },
+      {
+        "name": "坦克",
+        "weight": 1
+      },
+      {
+        "name": "肉盾",
+        "weight": 1
+      },
+      {
+        "name": "刺客",
+        "weight": 1
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T2",
+        "weight": 4
+      },
+      {
+        "name": "T0",
+        "weight": 4
+      },
+      {
+        "name": "T3",
+        "weight": 4
+      },
+      {
+        "name": "T1",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "攻击",
+        "weight": 4
+      },
+      {
+        "name": "激光炮",
+        "weight": 3
+      },
+      {
+        "name": "冰冻",
+        "weight": 2.1
+      },
+      {
+        "name": "隐身",
+        "weight": 2
+      },
+      {
+        "name": "神符",
+        "weight": 2
+      },
+      {
+        "name": "减速",
+        "weight": 1.3
+      },
+      {
+        "name": "吸血",
+        "weight": 1.3
+      },
+      {
+        "name": "移速",
+        "weight": 1.3
+      },
+      {
+        "name": "盛大开场",
+        "weight": 1
+      }
+    ],
+    "combos": []
+  },
+  "兔仙": {
+    "classes": [
+      {
+        "name": "辅助",
+        "weight": 4
+      },
+      {
+        "name": "战士",
+        "weight": 2
+      },
+      {
+        "name": "法师",
+        "weight": 2
+      },
+      {
+        "name": "射手",
+        "weight": 2
+      },
+      {
+        "name": "坦克",
+        "weight": 2
+      }
+    ],
+    "tiers": [],
+    "cards": [
+      {
+        "name": "蓄力重击",
+        "weight": 9.7
+      },
+      {
+        "name": "暴击",
+        "weight": 8
+      },
+      {
+        "name": "吸血",
+        "weight": 6.6
+      },
+      {
+        "name": "大运",
+        "weight": 4.3
+      },
+      {
+        "name": "复活",
+        "weight": 1.5
+      },
+      {
+        "name": "盛大开场",
+        "weight": 1
+      },
+      {
+        "name": "名刀",
+        "weight": 1
+      }
+    ],
+    "combos": []
+  },
+  "星星马": {
+    "classes": [
+      {
+        "name": "射手",
+        "weight": 1
+      }
+    ],
+    "tiers": [],
+    "cards": [],
+    "combos": []
+  },
+  "惊魂": {
+    "classes": [
+      {
+        "name": "坦克",
+        "weight": 3
+      },
+      {
+        "name": "法师",
+        "weight": 2
+      },
+      {
+        "name": "刺客",
+        "weight": 2
+      },
+      {
+        "name": "射手",
+        "weight": 2
+      },
+      {
+        "name": "辅助",
+        "weight": 1
+      }
+    ],
+    "tiers": [],
+    "cards": [
+      {
+        "name": "攻击",
+        "weight": 12.5
+      },
+      {
+        "name": "减速",
+        "weight": 5.8
+      },
+      {
+        "name": "加速",
+        "weight": 5.6
+      },
+      {
+        "name": "治疗",
+        "weight": 3.8
+      },
+      {
+        "name": "冷却",
+        "weight": 3.6
+      },
+      {
+        "name": "眩晕",
+        "weight": 3.5
+      },
+      {
+        "name": "百吨王",
+        "weight": 2
+      },
+      {
+        "name": "嘲讽",
+        "weight": 1.3
+      }
+    ],
+    "combos": []
+  },
+  "画中少女": {
+    "classes": [
+      {
+        "name": "法师",
+        "weight": 5
+      },
+      {
+        "name": "刺客",
+        "weight": 4
+      }
+    ],
+    "tiers": [],
+    "cards": [
+      {
+        "name": "位移",
+        "weight": 1.9
+      }
+    ],
+    "combos": []
+  },
+  "猎人": {
+    "classes": [
+      {
+        "name": "战士",
+        "weight": 2
+      },
+      {
+        "name": "法师",
+        "weight": 2
+      },
+      {
+        "name": "坦克",
+        "weight": 2
+      },
+      {
+        "name": "肉盾",
+        "weight": 2
+      }
+    ],
+    "tiers": [],
+    "cards": [
+      {
+        "name": "治疗",
+        "weight": 1.8
+      },
+      {
+        "name": "攻击",
+        "weight": 1.3
+      },
+      {
+        "name": "吸血",
+        "weight": 1
+      }
+    ],
+    "combos": []
+  },
+  "柜子": {
+    "classes": [
+      {
+        "name": "辅助",
+        "weight": 1
+      }
+    ],
+    "tiers": [],
+    "cards": [],
+    "combos": []
+  },
+  "章鱼": {
+    "classes": [
+      {
+        "name": "辅助",
+        "weight": 1
+      }
+    ],
+    "tiers": [],
+    "cards": [],
+    "combos": []
+  },
+  "丽芙卡": {
+    "classes": [
+      {
+        "name": "法师",
+        "weight": 2
+      }
+    ],
+    "tiers": [],
+    "cards": [],
+    "combos": []
+  },
+  "咚咚羊": {
+    "classes": [
+      {
+        "name": "射手",
+        "weight": 2
+      },
+      {
+        "name": "刺客",
+        "weight": 1
+      }
+    ],
+    "tiers": [],
+    "cards": [],
+    "combos": []
+  },
+  "圆圆子": {
+    "classes": [
+      {
+        "name": "法坦",
+        "weight": 1
+      },
+      {
+        "name": "坦克",
+        "weight": 1
+      }
+    ],
+    "tiers": [],
+    "cards": [],
+    "combos": []
+  },
+  "蛋小黄": {
+    "classes": [
+      {
+        "name": "战士",
+        "weight": 1
+      },
+      {
+        "name": "坦克",
+        "weight": 1
+      }
+    ],
+    "tiers": [
+      {
+        "name": "T0",
+        "weight": 2
+      },
+      {
+        "name": "T2",
+        "weight": 1
+      }
+    ],
+    "cards": [
+      {
+        "name": "攻击",
+        "weight": 12.2
+      },
+      {
+        "name": "大运",
+        "weight": 5.9
+      },
+      {
+        "name": "护壳",
+        "weight": 4.5
+      },
+      {
+        "name": "心衣",
+        "weight": 4.5
+      },
+      {
+        "name": "隐身",
+        "weight": 3.5
+      },
+      {
+        "name": "冷却",
+        "weight": 2.9
+      },
+      {
+        "name": "生机勃勃",
+        "weight": 2.9
+      },
+      {
+        "name": "过肩摔",
+        "weight": 2.6
+      },
+      {
+        "name": "物理",
+        "weight": 1.3
+      }
+    ],
+    "combos": []
+  },
+  "爆破师苏": {
+    "classes": [
+      {
+        "name": "射手",
+        "weight": 1
+      }
+    ],
+    "tiers": [],
+    "cards": [
+      {
+        "name": "隐身",
+        "weight": 1
+      }
+    ],
+    "combos": []
+  }
+}

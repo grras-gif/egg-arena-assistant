@@ -1,0 +1,26 @@
+{
+  "keyword": "超燃竞技场 运营",
+  "order": "pubdate",
+  "fetched_at": "2026-12-06T19:14:28.300Z",
+  "count": 2,
+  "items": [
+    {
+      "bvid": "BV1xaTE6UEXb",
+      "play": 18000,
+      "duration": 168,
+      "duration_raw": "2分48秒",
+      "pubdate": "2026-07-02",
+      "title": "【超燃系列】经济分配与运营",
+      "author": "忘忧z-Lethaeus"
+    },
+    {
+      "bvid": "BV1pDCMzpEEj",
+      "play": 16,
+      "duration": 195,
+      "duration_raw": "3分15秒",
+      "pubdate": "2026-12-06",
+      "title": "小绿日常翻盘运营Vlog",
+      "author": "超燃竞技场-寧月"
+    }
+  ]
+}

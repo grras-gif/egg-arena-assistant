@@ -1,0 +1,755 @@
+[
+  {
+    "name": "生机勃勃",
+    "mentions": 161,
+    "weighted": 1223,
+    "videos": 50,
+    "values": {
+      "regen_pct": {
+        "mean": 5,
+        "n": 2,
+        "samples": [
+          {
+            "val": 2,
+            "src": "danmaku",
+            "bvid": "BV19r421b7NN",
+            "ctx": "生机勃勃也分高低一级。最低级只能回复2%。最高级的就能回复8%。"
+          },
+          {
+            "val": 8,
+            "src": "danmaku",
+            "bvid": "BV19r421b7NN",
+            "ctx": "生机勃勃也分高低一级。最低级只能回复2%。最高级的就能回复8%。"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "金刚不坏",
+    "mentions": 50,
+    "weighted": 346.7,
+    "videos": 24,
+    "values": {}
+  },
+  {
+    "name": "护壳心衣",
+    "mentions": 26,
+    "weighted": 334.4,
+    "videos": 13,
+    "values": {
+      "ap_flat": {
+        "mean": 20,
+        "n": 2,
+        "samples": [
+          {
+            "val": 20,
+            "src": "ocr",
+            "bvid": "BV1RFSUBnETq",
+            "ctx": "护壳心衣措空飞刀\n魔鬼蛋物攻+20,，冷缩生命+250，冷却编减物攻+20，物穿+25，\n+109%，物穿+30%+15%，最大生命值冷缩+"
+          },
+          {
+            "val": 20,
+            "src": "ocr",
+            "bvid": "BV1RFSUBnETq",
+            "ctx": "护壳心衣措空飞刀\n魔鬼蛋物攻+20,，冷缩生命+250，冷却编减物攻+20，物穿+25，\n+109%，物穿+30%+15%，最大生命值冷缩+"
+          }
+        ]
+      },
+      "hp_flat": {
+        "mean": 225,
+        "n": 2,
+        "samples": [
+          {
+            "val": 250,
+            "src": "ocr",
+            "bvid": "BV1RFSUBnETq",
+            "ctx": "护壳心衣措空飞刀\n魔鬼蛋物攻+20,，冷缩生命+250，冷却编减物攻+20，物穿+25，\n+109%，物穿+30%+15%，最大生命值冷缩+"
+          },
+          {
+            "val": 200,
+            "src": "ocr",
+            "bvid": "BV1RFSUBnETq",
+            "ctx": "护壳心衣措空飞刀\n魔鬼蛋物攻+20,，冷缩生命+250，冷却编减物攻+20，物穿+25，\n+109%，物穿+30%+15%，最大生命值冷缩+"
+          }
+        ]
+      },
+      "pen_flat": {
+        "mean": 25,
+        "n": 1,
+        "samples": [
+          {
+            "val": 25,
+            "src": "ocr",
+            "bvid": "BV1RFSUBnETq",
+            "ctx": "护壳心衣措空飞刀\n魔鬼蛋物攻+20,，冷缩生命+250，冷却编减物攻+20，物穿+25，\n+109%，物穿+30%+15%，最大生命值冷缩+"
+          }
+        ]
+      },
+      "pen_pct": {
+        "mean": 30,
+        "n": 1,
+        "samples": [
+          {
+            "val": 30,
+            "src": "ocr",
+            "bvid": "BV1RFSUBnETq",
+            "ctx": "护壳心衣措空飞刀\n魔鬼蛋物攻+20,，冷缩生命+250，冷却编减物攻+20，物穿+25，\n+109%，物穿+30%+15%，最大生命值冷缩+"
+          }
+        ]
+      },
+      "cdr_pct": {
+        "mean": 10,
+        "n": 1,
+        "samples": [
+          {
+            "val": 10,
+            "src": "ocr",
+            "bvid": "BV1RFSUBnETq",
+            "ctx": "护壳心衣措空飞刀\n魔鬼蛋物攻+20,，冷缩生命+250，冷却编减物攻+20，物穿+25，\n+109%，物穿+30%+15%，最大生命值冷缩+"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "威力代价",
+    "mentions": 42,
+    "weighted": 329.2,
+    "videos": 24,
+    "values": {}
+  },
+  {
+    "name": "神符收集者",
+    "mentions": 83,
+    "weighted": 290.8,
+    "videos": 13,
+    "values": {
+      "cdr_flat": {
+        "mean": 60,
+        "n": 2,
+        "samples": [
+          {
+            "val": 60,
+            "src": "comment",
+            "bvid": "BV1tk8c6tEvC",
+            "ctx": "神符收集者” 品质:紫或至臻 达成条件:单局内累计获得12次神符增益 卡牌效果:替代你的超燃技为超神符收集者 冷却60秒，使用后可随机获得3"
+          },
+          {
+            "val": 60,
+            "src": "comment",
+            "bvid": "BV1tk8c6tEvC",
+            "ctx": "神符收集者 冷却60秒，使用后可随机获得3～4个神符效果 至臻卡牌情况下3~4个 紫色卡牌情况下2~3个"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "潜伏者",
+    "mentions": 34,
+    "weighted": 287.4,
+    "videos": 22,
+    "values": {}
+  },
+  {
+    "name": "坚韧起源",
+    "mentions": 33,
+    "weighted": 280.3,
+    "videos": 16,
+    "values": {}
+  },
+  {
+    "name": "超能弹弓",
+    "mentions": 35,
+    "weighted": 254.9,
+    "videos": 19,
+    "values": {}
+  },
+  {
+    "name": "连锁反应",
+    "mentions": 23,
+    "weighted": 220.3,
+    "videos": 10,
+    "values": {
+      "regen_pct": {
+        "mean": 8,
+        "n": 1,
+        "samples": [
+          {
+            "val": 8,
+            "src": "ocr",
+            "bvid": "BV14HZNYjER8",
+            "ctx": "连锁反应高麦凯歌律动达人\n你的普攻命中敌方角击杀敌方角色时回复每次跳跃后获得3秒加\n色时会使你的所有技20%最大生命值，助速效果，移速提高\n"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "重启回响",
+    "mentions": 23,
+    "weighted": 170,
+    "videos": 12,
+    "values": {}
+  },
+  {
+    "name": "电磁炮",
+    "mentions": 12,
+    "weighted": 133.1,
+    "videos": 7,
+    "values": {}
+  },
+  {
+    "name": "疾步",
+    "mentions": 16,
+    "weighted": 127.2,
+    "videos": 5,
+    "values": {}
+  },
+  {
+    "name": "能量转化仪",
+    "mentions": 10,
+    "weighted": 108.8,
+    "videos": 8,
+    "values": {}
+  },
+  {
+    "name": "破壳锤",
+    "mentions": 10,
+    "weighted": 108.2,
+    "videos": 6,
+    "values": {}
+  },
+  {
+    "name": "暗黑戒指",
+    "mentions": 10,
+    "weighted": 90.9,
+    "videos": 6,
+    "values": {}
+  },
+  {
+    "name": "传感接收器",
+    "mentions": 8,
+    "weighted": 83.3,
+    "videos": 8,
+    "values": {}
+  },
+  {
+    "name": "碾压者手甲",
+    "mentions": 9,
+    "weighted": 80.8,
+    "videos": 4,
+    "values": {}
+  },
+  {
+    "name": "能奶能打",
+    "mentions": 9,
+    "weighted": 80,
+    "videos": 6,
+    "values": {}
+  },
+  {
+    "name": "动能铁臂",
+    "mentions": 9,
+    "weighted": 79.8,
+    "videos": 6,
+    "values": {}
+  },
+  {
+    "name": "降温斗篷",
+    "mentions": 10,
+    "weighted": 79.6,
+    "videos": 6,
+    "values": {}
+  },
+  {
+    "name": "冰心战甲",
+    "mentions": 10,
+    "weighted": 77.9,
+    "videos": 4,
+    "values": {
+      "crit_flat": {
+        "mean": 1,
+        "n": 1,
+        "samples": [
+          {
+            "val": 1,
+            "src": "danmaku",
+            "bvid": "BV1seW5zfEBD",
+            "ctx": "冰心战甲，技能3点伤害，甚至暴击1点"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "精湛技艺",
+    "mentions": 9,
+    "weighted": 73.8,
+    "videos": 6,
+    "values": {}
+  },
+  {
+    "name": "二段跳",
+    "mentions": 10,
+    "weighted": 72.4,
+    "videos": 7,
+    "values": {}
+  },
+  {
+    "name": "安全气囊",
+    "mentions": 11,
+    "weighted": 72,
+    "videos": 6,
+    "values": {}
+  },
+  {
+    "name": "降维打击",
+    "mentions": 12,
+    "weighted": 71.1,
+    "videos": 5,
+    "values": {}
+  },
+  {
+    "name": "猎影强弩",
+    "mentions": 9,
+    "weighted": 65.5,
+    "videos": 8,
+    "values": {}
+  },
+  {
+    "name": "脉冲发射器",
+    "mentions": 2,
+    "weighted": 63.2,
+    "videos": 1,
+    "values": {}
+  },
+  {
+    "name": "攻击附魔",
+    "mentions": 8,
+    "weighted": 61.6,
+    "videos": 6,
+    "values": {}
+  },
+  {
+    "name": "急救箱",
+    "mentions": 2,
+    "weighted": 59.1,
+    "videos": 1,
+    "values": {}
+  },
+  {
+    "name": "反弹马甲",
+    "mentions": 7,
+    "weighted": 57,
+    "videos": 6,
+    "values": {}
+  },
+  {
+    "name": "返璞归真",
+    "mentions": 4,
+    "weighted": 55.4,
+    "videos": 2,
+    "values": {}
+  },
+  {
+    "name": "猫猫拳",
+    "mentions": 8,
+    "weighted": 50.3,
+    "videos": 5,
+    "values": {}
+  },
+  {
+    "name": "汲取之刃",
+    "mentions": 10,
+    "weighted": 47.5,
+    "videos": 8,
+    "values": {}
+  },
+  {
+    "name": "带刺尖壳",
+    "mentions": 5,
+    "weighted": 44.5,
+    "videos": 5,
+    "values": {}
+  },
+  {
+    "name": "动能循环",
+    "mentions": 4,
+    "weighted": 42.3,
+    "videos": 3,
+    "values": {}
+  },
+  {
+    "name": "极巨化",
+    "mentions": 6,
+    "weighted": 38.6,
+    "videos": 4,
+    "values": {}
+  },
+  {
+    "name": "跃迁匕首",
+    "mentions": 3,
+    "weighted": 37.1,
+    "videos": 3,
+    "values": {}
+  },
+  {
+    "name": "怒意",
+    "mentions": 6,
+    "weighted": 30.4,
+    "videos": 4,
+    "values": {}
+  },
+  {
+    "name": "不稳定晕眩",
+    "mentions": 2,
+    "weighted": 27.6,
+    "videos": 2,
+    "values": {}
+  },
+  {
+    "name": "摇摆步",
+    "mentions": 2,
+    "weighted": 27.6,
+    "videos": 2,
+    "values": {}
+  },
+  {
+    "name": "节节高",
+    "mentions": 3,
+    "weighted": 23.6,
+    "videos": 2,
+    "values": {}
+  },
+  {
+    "name": "咪的大巴掌",
+    "mentions": 7,
+    "weighted": 23.3,
+    "videos": 1,
+    "values": {}
+  },
+  {
+    "name": "猎空飞刀",
+    "mentions": 3,
+    "weighted": 23.2,
+    "videos": 3,
+    "values": {}
+  },
+  {
+    "name": "能量大师",
+    "mentions": 4,
+    "weighted": 22.5,
+    "videos": 3,
+    "values": {}
+  },
+  {
+    "name": "巨人猎手",
+    "mentions": 4,
+    "weighted": 22.5,
+    "videos": 2,
+    "values": {}
+  },
+  {
+    "name": "超载熔炉",
+    "mentions": 3,
+    "weighted": 21.5,
+    "videos": 2,
+    "values": {}
+  },
+  {
+    "name": "开盲盒",
+    "mentions": 4,
+    "weighted": 19.8,
+    "videos": 2,
+    "values": {}
+  },
+  {
+    "name": "碎星十字弓",
+    "mentions": 3,
+    "weighted": 18,
+    "videos": 3,
+    "values": {}
+  },
+  {
+    "name": "闪身步",
+    "mentions": 3,
+    "weighted": 17.4,
+    "videos": 3,
+    "values": {}
+  },
+  {
+    "name": "制裁指环",
+    "mentions": 4,
+    "weighted": 17.2,
+    "videos": 1,
+    "values": {}
+  },
+  {
+    "name": "超安全气囊",
+    "mentions": 3,
+    "weighted": 15.4,
+    "videos": 3,
+    "values": {}
+  },
+  {
+    "name": "不烧心",
+    "mentions": 2,
+    "weighted": 14,
+    "videos": 2,
+    "values": {}
+  },
+  {
+    "name": "措空飞刀",
+    "mentions": 1,
+    "weighted": 12.1,
+    "videos": 1,
+    "values": {
+      "ap_flat": {
+        "mean": 20,
+        "n": 2,
+        "samples": [
+          {
+            "val": 20,
+            "src": "ocr",
+            "bvid": "BV1RFSUBnETq",
+            "ctx": "措空飞刀\n魔鬼蛋物攻+20,，冷缩生命+250，冷却编减物攻+20，物穿+25，\n+109%，物穿+30%+15%，最大生命值冷缩+10%，"
+          },
+          {
+            "val": 20,
+            "src": "ocr",
+            "bvid": "BV1RFSUBnETq",
+            "ctx": "措空飞刀\n魔鬼蛋物攻+20,，冷缩生命+250，冷却编减物攻+20，物穿+25，\n+109%，物穿+30%+15%，最大生命值冷缩+10%，"
+          }
+        ]
+      },
+      "hp_flat": {
+        "mean": 225,
+        "n": 2,
+        "samples": [
+          {
+            "val": 250,
+            "src": "ocr",
+            "bvid": "BV1RFSUBnETq",
+            "ctx": "措空飞刀\n魔鬼蛋物攻+20,，冷缩生命+250，冷却编减物攻+20，物穿+25，\n+109%，物穿+30%+15%，最大生命值冷缩+10%，"
+          },
+          {
+            "val": 200,
+            "src": "ocr",
+            "bvid": "BV1RFSUBnETq",
+            "ctx": "措空飞刀\n魔鬼蛋物攻+20,，冷缩生命+250，冷却编减物攻+20，物穿+25，\n+109%，物穿+30%+15%，最大生命值冷缩+10%，"
+          }
+        ]
+      },
+      "pen_flat": {
+        "mean": 25,
+        "n": 1,
+        "samples": [
+          {
+            "val": 25,
+            "src": "ocr",
+            "bvid": "BV1RFSUBnETq",
+            "ctx": "措空飞刀\n魔鬼蛋物攻+20,，冷缩生命+250，冷却编减物攻+20，物穿+25，\n+109%，物穿+30%+15%，最大生命值冷缩+10%，"
+          }
+        ]
+      },
+      "pen_pct": {
+        "mean": 30,
+        "n": 1,
+        "samples": [
+          {
+            "val": 30,
+            "src": "ocr",
+            "bvid": "BV1RFSUBnETq",
+            "ctx": "措空飞刀\n魔鬼蛋物攻+20,，冷缩生命+250，冷却编减物攻+20，物穿+25，\n+109%，物穿+30%+15%，最大生命值冷缩+10%，"
+          }
+        ]
+      },
+      "cdr_pct": {
+        "mean": 10,
+        "n": 1,
+        "samples": [
+          {
+            "val": 10,
+            "src": "ocr",
+            "bvid": "BV1RFSUBnETq",
+            "ctx": "措空飞刀\n魔鬼蛋物攻+20,，冷缩生命+250，冷却编减物攻+20，物穿+25，\n+109%，物穿+30%+15%，最大生命值冷缩+10%，"
+          }
+        ]
+      },
+      "ad_flat": {
+        "mean": 20,
+        "n": 1,
+        "samples": [
+          {
+            "val": 20,
+            "src": "ocr",
+            "bvid": "BV1RFSUBnETq",
+            "ctx": "措空飞刀\n魔鬼蛋物攻+20,，冷缩生命+250，冷却编减物攻+20，物穿+25，\n+109%，物穿+30%+15%，最大生命值冷缩+10%，"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "活力卫衣",
+    "mentions": 1,
+    "weighted": 12,
+    "videos": 1,
+    "values": {}
+  },
+  {
+    "name": "崎岖外壳",
+    "mentions": 1,
+    "weighted": 12,
+    "videos": 1,
+    "values": {}
+  },
+  {
+    "name": "怒火中烧",
+    "mentions": 1,
+    "weighted": 12,
+    "videos": 1,
+    "values": {
+      "ap_flat": {
+        "mean": 200,
+        "n": 1,
+        "samples": [
+          {
+            "val": 200,
+            "src": "danmaku",
+            "bvid": "BV1aMNUe8E9T",
+            "ctx": "怒火中烧300物攻200法攻"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "财源滚滚",
+    "mentions": 2,
+    "weighted": 9.3,
+    "videos": 2,
+    "values": {}
+  },
+  {
+    "name": "炙热长袍",
+    "mentions": 3,
+    "weighted": 8.7,
+    "videos": 2,
+    "values": {}
+  },
+  {
+    "name": "护体背心",
+    "mentions": 4,
+    "weighted": 8.5,
+    "videos": 4,
+    "values": {}
+  },
+  {
+    "name": "唯我独尊",
+    "mentions": 1,
+    "weighted": 7.7,
+    "videos": 1,
+    "values": {}
+  },
+  {
+    "name": "钛合夹克",
+    "mentions": 1,
+    "weighted": 7.7,
+    "videos": 1,
+    "values": {}
+  },
+  {
+    "name": "八方来财",
+    "mentions": 1,
+    "weighted": 7.7,
+    "videos": 1,
+    "values": {}
+  },
+  {
+    "name": "浪仔踢球",
+    "mentions": 1,
+    "weighted": 6.9,
+    "videos": 1,
+    "values": {}
+  },
+  {
+    "name": "隆重谢幕",
+    "mentions": 2,
+    "weighted": 6.1,
+    "videos": 2,
+    "values": {}
+  },
+  {
+    "name": "端午安康",
+    "mentions": 1,
+    "weighted": 3.6,
+    "videos": 1,
+    "values": {}
+  },
+  {
+    "name": "智械涡轮",
+    "mentions": 1,
+    "weighted": 3.5,
+    "videos": 1,
+    "values": {}
+  },
+  {
+    "name": "不败传奇",
+    "mentions": 1,
+    "weighted": 3.5,
+    "videos": 1,
+    "values": {}
+  },
+  {
+    "name": "恶有恶报",
+    "mentions": 1,
+    "weighted": 3.5,
+    "videos": 1,
+    "values": {}
+  },
+  {
+    "name": "双重追击",
+    "mentions": 1,
+    "weighted": 3.3,
+    "videos": 1,
+    "values": {}
+  },
+  {
+    "name": "紧急避险",
+    "mentions": 1,
+    "weighted": 3.3,
+    "videos": 1,
+    "values": {}
+  },
+  {
+    "name": "离子光刃",
+    "mentions": 1,
+    "weighted": 3.3,
+    "videos": 1,
+    "values": {}
+  },
+  {
+    "name": "超载光炮",
+    "mentions": 1,
+    "weighted": 3.3,
+    "videos": 1,
+    "values": {}
+  },
+  {
+    "name": "精确格挡",
+    "mentions": 1,
+    "weighted": 1.3,
+    "videos": 1,
+    "values": {}
+  },
+  {
+    "name": "撼地重斧",
+    "mentions": 1,
+    "weighted": 1,
+    "videos": 1,
+    "values": {}
+  }
+]

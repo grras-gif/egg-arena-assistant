@@ -1,0 +1,12 @@
+node_modules/
+raw/
+ocr/
+logs*
+*.log
+.deps/
+.npm/
+*.apk
+.gradle/
+android/app/build/
+android/local.properties
+.github/*.md

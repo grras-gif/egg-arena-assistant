@@ -1,0 +1,50 @@
+[
+  {
+    "name": "生命",
+    "stats": {
+      "physical_def": {
+        "value": 20,
+        "samples": 2
+      },
+      "physical_pen": {
+        "value": 25,
+        "samples": 1
+      },
+      "cdr": {
+        "value": 10,
+        "samples": 2
+      },
+      "hp": {
+        "value": 275,
+        "samples": 2
+      }
+    }
+  },
+  {
+    "name": "暴击",
+    "stats": {
+      "crit": {
+        "value": 388,
+        "samples": 1
+      }
+    }
+  },
+  {
+    "name": "护盾",
+    "stats": {
+      "crit": {
+        "value": 20,
+        "samples": 1
+      }
+    }
+  },
+  {
+    "name": "物理",
+    "stats": {
+      "crit": {
+        "value": 30,
+        "samples": 1
+      }
+    }
+  }
+]

@@ -1,0 +1,1188 @@
+[
+  {
+    "name": "蛋小蓝",
+    "mentions": 2381,
+    "weighted": 111009.4,
+    "videos": 150,
+    "senti": {
+      "强": 12495,
+      "弱": 340,
+      "削": 1338,
+      "Buff": 4791
+    },
+    "tiers": [
+      {
+        "weight": 176
+      }
+    ],
+    "classGuess": [
+      {
+        "cls": "法师",
+        "weight": 1613
+      },
+      {
+        "cls": "刺客",
+        "weight": 906
+      },
+      {
+        "cls": "射手",
+        "weight": 874
+      },
+      {
+        "cls": "辅助",
+        "weight": 759
+      },
+      {
+        "cls": "肉盾",
+        "weight": 624
+      },
+      {
+        "cls": "坦克",
+        "weight": 445
+      }
+    ]
+  },
+  {
+    "name": "蛋小黑",
+    "mentions": 2308,
+    "weighted": 108245.9,
+    "videos": 168,
+    "senti": {
+      "强": 14398,
+      "弱": 201,
+      "削": 2741,
+      "Buff": 2531
+    },
+    "tiers": [
+      {
+        "weight": 126
+      }
+    ],
+    "classGuess": [
+      {
+        "cls": "刺客",
+        "weight": 1410
+      },
+      {
+        "cls": "辅助",
+        "weight": 805
+      },
+      {
+        "cls": "射手",
+        "weight": 665
+      },
+      {
+        "cls": "肉盾",
+        "weight": 404
+      },
+      {
+        "cls": "坦克",
+        "weight": 384
+      },
+      {
+        "cls": "战士",
+        "weight": 342
+      },
+      {
+        "cls": "法师",
+        "weight": 268
+      }
+    ]
+  },
+  {
+    "name": "魔鬼蛋",
+    "mentions": 1591,
+    "weighted": 76375.6,
+    "videos": 141,
+    "senti": {
+      "强": 8364,
+      "弱": 472,
+      "削": 425,
+      "Buff": 3093
+    },
+    "tiers": [
+      {
+        "weight": 838
+      }
+    ],
+    "classGuess": [
+      {
+        "cls": "肉盾",
+        "weight": 869
+      },
+      {
+        "cls": "坦克",
+        "weight": 791
+      },
+      {
+        "cls": "射手",
+        "weight": 569
+      },
+      {
+        "cls": "辅助",
+        "weight": 439
+      },
+      {
+        "cls": "刺客",
+        "weight": 264
+      },
+      {
+        "cls": "法师",
+        "weight": 243
+      },
+      {
+        "cls": "战士",
+        "weight": 111
+      }
+    ]
+  },
+  {
+    "name": "蛋小粉",
+    "mentions": 1308,
+    "weighted": 59839.1,
+    "videos": 125,
+    "senti": {
+      "强": 9219,
+      "弱": 340,
+      "削": 839,
+      "Buff": 2811
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "射手",
+        "weight": 1238
+      },
+      {
+        "cls": "辅助",
+        "weight": 350
+      },
+      {
+        "cls": "刺客",
+        "weight": 332
+      },
+      {
+        "cls": "肉盾",
+        "weight": 250
+      },
+      {
+        "cls": "坦克",
+        "weight": 250
+      },
+      {
+        "cls": "法师",
+        "weight": 125
+      },
+      {
+        "cls": "战士",
+        "weight": 39
+      }
+    ]
+  },
+  {
+    "name": "蛋小黄",
+    "mentions": 1105,
+    "weighted": 59787.1,
+    "videos": 131,
+    "senti": {
+      "强": 6869,
+      "弱": 466,
+      "削": 814,
+      "Buff": 2823
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "辅助",
+        "weight": 547
+      },
+      {
+        "cls": "射手",
+        "weight": 322
+      },
+      {
+        "cls": "战士",
+        "weight": 319
+      },
+      {
+        "cls": "肉盾",
+        "weight": 288
+      },
+      {
+        "cls": "坦克",
+        "weight": 212
+      },
+      {
+        "cls": "法师",
+        "weight": 69
+      },
+      {
+        "cls": "刺客",
+        "weight": 21
+      }
+    ]
+  },
+  {
+    "name": "蛋小绿",
+    "mentions": 1139,
+    "weighted": 58952.8,
+    "videos": 118,
+    "senti": {
+      "强": 10643,
+      "弱": 440,
+      "削": 2040,
+      "Buff": 2125
+    },
+    "tiers": [
+      {
+        "weight": 198
+      }
+    ],
+    "classGuess": [
+      {
+        "cls": "辅助",
+        "weight": 1667
+      },
+      {
+        "cls": "射手",
+        "weight": 616
+      },
+      {
+        "cls": "坦克",
+        "weight": 281
+      },
+      {
+        "cls": "肉盾",
+        "weight": 254
+      },
+      {
+        "cls": "法师",
+        "weight": 156
+      },
+      {
+        "cls": "刺客",
+        "weight": 131
+      },
+      {
+        "cls": "战士",
+        "weight": 114
+      }
+    ]
+  },
+  {
+    "name": "饶舌诗人",
+    "mentions": 724,
+    "weighted": 41538.3,
+    "videos": 94,
+    "senti": {
+      "强": 7621,
+      "弱": 440,
+      "削": 986,
+      "Buff": 2082
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "辅助",
+        "weight": 473
+      },
+      {
+        "cls": "射手",
+        "weight": 470
+      },
+      {
+        "cls": "法师",
+        "weight": 453
+      },
+      {
+        "cls": "肉盾",
+        "weight": 103
+      },
+      {
+        "cls": "坦克",
+        "weight": 62
+      }
+    ]
+  },
+  {
+    "name": "黑拳瓦格纳",
+    "mentions": 650,
+    "weighted": 39915.6,
+    "videos": 75,
+    "senti": {
+      "强": 6211,
+      "弱": 396,
+      "削": 1829,
+      "Buff": 791
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "战士",
+        "weight": 889
+      },
+      {
+        "cls": "射手",
+        "weight": 723
+      },
+      {
+        "cls": "法师",
+        "weight": 205
+      },
+      {
+        "cls": "肉盾",
+        "weight": 117
+      }
+    ]
+  },
+  {
+    "name": "蛋小红",
+    "mentions": 831,
+    "weighted": 36160.9,
+    "videos": 134,
+    "senti": {
+      "强": 5984,
+      "弱": 264,
+      "削": 950,
+      "Buff": 1414
+    },
+    "tiers": [
+      {
+        "weight": 7
+      }
+    ],
+    "classGuess": [
+      {
+        "cls": "射手",
+        "weight": 563
+      },
+      {
+        "cls": "法师",
+        "weight": 516
+      },
+      {
+        "cls": "辅助",
+        "weight": 467
+      },
+      {
+        "cls": "战士",
+        "weight": 463
+      },
+      {
+        "cls": "肉盾",
+        "weight": 42
+      },
+      {
+        "cls": "刺客",
+        "weight": 7
+      }
+    ]
+  },
+  {
+    "name": "失心熊",
+    "mentions": 544,
+    "weighted": 26166.5,
+    "videos": 85,
+    "senti": {
+      "强": 2539,
+      "弱": 338,
+      "削": 518,
+      "Buff": 2081
+    },
+    "tiers": [
+      {
+        "weight": 854
+      }
+    ],
+    "classGuess": [
+      {
+        "cls": "辅助",
+        "weight": 1090
+      },
+      {
+        "cls": "射手",
+        "weight": 256
+      },
+      {
+        "cls": "战士",
+        "weight": 32
+      },
+      {
+        "cls": "刺客",
+        "weight": 22
+      },
+      {
+        "cls": "坦克",
+        "weight": 19
+      },
+      {
+        "cls": "肉盾",
+        "weight": 15
+      },
+      {
+        "cls": "法坦",
+        "weight": 14
+      },
+      {
+        "cls": "法师",
+        "weight": 7
+      }
+    ]
+  },
+  {
+    "name": "僵尸博士",
+    "mentions": 320,
+    "weighted": 21689.4,
+    "videos": 56,
+    "senti": {
+      "强": 2775,
+      "弱": 416,
+      "削": 604,
+      "Buff": 1393
+    },
+    "tiers": [
+      {
+        "weight": 125
+      }
+    ],
+    "classGuess": [
+      {
+        "cls": "坦克",
+        "weight": 195
+      },
+      {
+        "cls": "辅助",
+        "weight": 89
+      },
+      {
+        "cls": "肉盾",
+        "weight": 85
+      },
+      {
+        "cls": "射手",
+        "weight": 85
+      }
+    ]
+  },
+  {
+    "name": "雷霆太奶",
+    "mentions": 257,
+    "weighted": 16173.4,
+    "videos": 46,
+    "senti": {
+      "强": 3050,
+      "弱": 86,
+      "削": 174,
+      "Buff": 510
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "坦克",
+        "weight": 192
+      },
+      {
+        "cls": "法师",
+        "weight": 172
+      },
+      {
+        "cls": "肉盾",
+        "weight": 94
+      },
+      {
+        "cls": "法坦",
+        "weight": 15
+      },
+      {
+        "cls": "射手",
+        "weight": 9
+      }
+    ]
+  },
+  {
+    "name": "仔仔熊",
+    "mentions": 334,
+    "weighted": 14932.2,
+    "videos": 87,
+    "senti": {
+      "强": 2089,
+      "弱": 168,
+      "削": 280,
+      "Buff": 588
+    },
+    "tiers": [
+      {
+        "weight": 283
+      }
+    ],
+    "classGuess": [
+      {
+        "cls": "射手",
+        "weight": 392
+      },
+      {
+        "cls": "辅助",
+        "weight": 289
+      },
+      {
+        "cls": "法师",
+        "weight": 138
+      },
+      {
+        "cls": "坦克",
+        "weight": 99
+      },
+      {
+        "cls": "肉盾",
+        "weight": 26
+      }
+    ]
+  },
+  {
+    "name": "冷面千金竹月",
+    "mentions": 149,
+    "weighted": 8775.3,
+    "videos": 65,
+    "senti": {
+      "强": 1715,
+      "弱": 136,
+      "削": 400,
+      "Buff": 195
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "刺客",
+        "weight": 296
+      },
+      {
+        "cls": "射手",
+        "weight": 246
+      },
+      {
+        "cls": "法师",
+        "weight": 170
+      }
+    ]
+  },
+  {
+    "name": "大祭司木西恩",
+    "mentions": 132,
+    "weighted": 8253.6,
+    "videos": 35,
+    "senti": {
+      "强": 1578,
+      "弱": 167,
+      "削": 726,
+      "Buff": 167
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "肉盾",
+        "weight": 449
+      },
+      {
+        "cls": "坦克",
+        "weight": 12
+      },
+      {
+        "cls": "射手",
+        "weight": 7
+      }
+    ]
+  },
+  {
+    "name": "宁红夜",
+    "mentions": 133,
+    "weighted": 7872.4,
+    "videos": 42,
+    "senti": {
+      "强": 2348,
+      "弱": 167,
+      "削": 198,
+      "Buff": 1014
+    },
+    "tiers": [
+      {
+        "weight": 17
+      }
+    ],
+    "classGuess": [
+      {
+        "cls": "肉盾",
+        "weight": 167
+      },
+      {
+        "cls": "射手",
+        "weight": 85
+      },
+      {
+        "cls": "法师",
+        "weight": 36
+      },
+      {
+        "cls": "战士",
+        "weight": 31
+      },
+      {
+        "cls": "刺客",
+        "weight": 30
+      },
+      {
+        "cls": "辅助",
+        "weight": 19
+      }
+    ]
+  },
+  {
+    "name": "古风小生汪伦",
+    "mentions": 80,
+    "weighted": 6265.1,
+    "videos": 16,
+    "senti": {
+      "强": 885,
+      "弱": 0,
+      "削": 0,
+      "Buff": 0
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "辅助",
+        "weight": 270
+      },
+      {
+        "cls": "法师",
+        "weight": 24
+      }
+    ]
+  },
+  {
+    "name": "双面教师林野",
+    "mentions": 70,
+    "weighted": 4680.2,
+    "videos": 22,
+    "senti": {
+      "强": 918,
+      "弱": 0,
+      "削": 45,
+      "Buff": 28
+    },
+    "tiers": [
+      {
+        "weight": 182
+      }
+    ],
+    "classGuess": [
+      {
+        "cls": "射手",
+        "weight": 195
+      }
+    ]
+  },
+  {
+    "name": "玫瑰骑士",
+    "mentions": 68,
+    "weighted": 4139.2,
+    "videos": 36,
+    "senti": {
+      "强": 363,
+      "弱": 175,
+      "削": 195,
+      "Buff": 0
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "法师",
+        "weight": 110
+      },
+      {
+        "cls": "刺客",
+        "weight": 31
+      },
+      {
+        "cls": "射手",
+        "weight": 7
+      }
+    ]
+  },
+  {
+    "name": "游游白柳仙",
+    "mentions": 61,
+    "weighted": 3808.2,
+    "videos": 19,
+    "senti": {
+      "强": 850,
+      "弱": 0,
+      "削": 7,
+      "Buff": 0
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "法师",
+        "weight": 196
+      },
+      {
+        "cls": "辅助",
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "name": "狸猫大力",
+    "mentions": 55,
+    "weighted": 3409.5,
+    "videos": 21,
+    "senti": {
+      "强": 220,
+      "弱": 0,
+      "削": 0,
+      "Buff": 125
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "辅助",
+        "weight": 108
+      }
+    ]
+  },
+  {
+    "name": "仙人掌丘丘",
+    "mentions": 53,
+    "weighted": 3335.6,
+    "videos": 23,
+    "senti": {
+      "强": 118,
+      "弱": 0,
+      "削": 83,
+      "Buff": 266
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "刺客",
+        "weight": 7
+      }
+    ]
+  },
+  {
+    "name": "丧心护士海瑟",
+    "mentions": 31,
+    "weighted": 2631.7,
+    "videos": 13,
+    "senti": {
+      "强": 920,
+      "弱": 0,
+      "削": 169,
+      "Buff": 413
+    },
+    "tiers": [],
+    "classGuess": []
+  },
+  {
+    "name": "小太阳葵葵",
+    "mentions": 56,
+    "weighted": 2536.9,
+    "videos": 27,
+    "senti": {
+      "强": 232,
+      "弱": 86,
+      "削": 0,
+      "Buff": 0
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "射手",
+        "weight": 178
+      },
+      {
+        "cls": "坦克",
+        "weight": 125
+      },
+      {
+        "cls": "战士",
+        "weight": 7
+      }
+    ]
+  },
+  {
+    "name": "元气丸子",
+    "mentions": 44,
+    "weighted": 2307,
+    "videos": 19,
+    "senti": {
+      "强": 168,
+      "弱": 0,
+      "削": 0,
+      "Buff": 25
+    },
+    "tiers": [
+      {
+        "weight": 84
+      }
+    ],
+    "classGuess": [
+      {
+        "cls": "战士",
+        "weight": 84
+      },
+      {
+        "cls": "法师",
+        "weight": 50
+      }
+    ]
+  },
+  {
+    "name": "劝学小子",
+    "mentions": 53,
+    "weighted": 1915.3,
+    "videos": 33,
+    "senti": {
+      "强": 140,
+      "弱": 0,
+      "削": 0,
+      "Buff": 82
+    },
+    "tiers": [
+      {
+        "weight": 85
+      }
+    ],
+    "classGuess": [
+      {
+        "cls": "射手",
+        "weight": 382
+      }
+    ]
+  },
+  {
+    "name": "淘气丸子",
+    "mentions": 54,
+    "weighted": 1882.7,
+    "videos": 29,
+    "senti": {
+      "强": 68,
+      "弱": 0,
+      "削": 84,
+      "Buff": 0
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "刺客",
+        "weight": 31
+      },
+      {
+        "cls": "战士",
+        "weight": 10
+      }
+    ]
+  },
+  {
+    "name": "画中少女格蕾",
+    "mentions": 31,
+    "weighted": 1879.3,
+    "videos": 19,
+    "senti": {
+      "强": 988,
+      "弱": 0,
+      "削": 127,
+      "Buff": 431
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "法师",
+        "weight": 221
+      },
+      {
+        "cls": "战士",
+        "weight": 113
+      },
+      {
+        "cls": "刺客",
+        "weight": 26
+      }
+    ]
+  },
+  {
+    "name": "咸鱼蛋",
+    "mentions": 45,
+    "weighted": 1854.3,
+    "videos": 16,
+    "senti": {
+      "强": 112,
+      "弱": 0,
+      "削": 21,
+      "Buff": 0
+    },
+    "tiers": [],
+    "classGuess": []
+  },
+  {
+    "name": "刺猬绷绷",
+    "mentions": 38,
+    "weighted": 1524.9,
+    "videos": 21,
+    "senti": {
+      "强": 137,
+      "弱": 0,
+      "削": 72,
+      "Buff": 195
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "射手",
+        "weight": 7
+      }
+    ]
+  },
+  {
+    "name": "小象哆哆",
+    "mentions": 35,
+    "weighted": 1340.3,
+    "videos": 20,
+    "senti": {
+      "强": 243,
+      "弱": 100,
+      "削": 23,
+      "Buff": 0
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "辅助",
+        "weight": 154
+      }
+    ]
+  },
+  {
+    "name": "爆破师苏",
+    "mentions": 31,
+    "weighted": 1060.4,
+    "videos": 27,
+    "senti": {
+      "强": 127,
+      "弱": 50,
+      "削": 0,
+      "Buff": 0
+    },
+    "tiers": [
+      {
+        "weight": 33
+      }
+    ],
+    "classGuess": [
+      {
+        "cls": "辅助",
+        "weight": 128
+      },
+      {
+        "cls": "射手",
+        "weight": 33
+      }
+    ]
+  },
+  {
+    "name": "刀盾狗",
+    "mentions": 17,
+    "weighted": 986.7,
+    "videos": 14,
+    "senti": {
+      "强": 254,
+      "弱": 88,
+      "削": 28,
+      "Buff": 0
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "战士",
+        "weight": 166
+      }
+    ]
+  },
+  {
+    "name": "袋鼠嘟宝",
+    "mentions": 18,
+    "weighted": 967.6,
+    "videos": 16,
+    "senti": {
+      "强": 137,
+      "弱": 0,
+      "削": 23,
+      "Buff": 134
+    },
+    "tiers": [],
+    "classGuess": []
+  },
+  {
+    "name": "极光女神典伊",
+    "mentions": 14,
+    "weighted": 830.5,
+    "videos": 8,
+    "senti": {
+      "强": 0,
+      "弱": 0,
+      "削": 0,
+      "Buff": 0
+    },
+    "tiers": [],
+    "classGuess": []
+  },
+  {
+    "name": "丽芙卡",
+    "mentions": 13,
+    "weighted": 723.9,
+    "videos": 10,
+    "senti": {
+      "强": 207,
+      "弱": 23,
+      "削": 0,
+      "Buff": 125
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "法师",
+        "weight": 112
+      }
+    ]
+  },
+  {
+    "name": "DongDong羊",
+    "mentions": 7,
+    "weighted": 721.6,
+    "videos": 7,
+    "senti": {
+      "强": 228,
+      "弱": 0,
+      "削": 0,
+      "Buff": 177
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "射手",
+        "weight": 177
+      },
+      {
+        "cls": "刺客",
+        "weight": 51
+      }
+    ]
+  },
+  {
+    "name": "圆圆子",
+    "mentions": 11,
+    "weighted": 607.1,
+    "videos": 10,
+    "senti": {
+      "强": 77,
+      "弱": 0,
+      "削": 0,
+      "Buff": 181
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "法坦",
+        "weight": 116
+      },
+      {
+        "cls": "坦克",
+        "weight": 38
+      }
+    ]
+  },
+  {
+    "name": "晨曦骑士蕾娜",
+    "mentions": 9,
+    "weighted": 593.7,
+    "videos": 7,
+    "senti": {
+      "强": 685,
+      "弱": 0,
+      "削": 0,
+      "Buff": 0
+    },
+    "tiers": [],
+    "classGuess": []
+  },
+  {
+    "name": "吞星者",
+    "mentions": 5,
+    "weighted": 445.9,
+    "videos": 5,
+    "senti": {
+      "强": 446,
+      "弱": 0,
+      "削": 0,
+      "Buff": 0
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "坦克",
+        "weight": 31
+      }
+    ]
+  },
+  {
+    "name": "仓鼠米仔",
+    "mentions": 16,
+    "weighted": 412.2,
+    "videos": 9,
+    "senti": {
+      "强": 0,
+      "弱": 0,
+      "削": 0,
+      "Buff": 0
+    },
+    "tiers": [],
+    "classGuess": [
+      {
+        "cls": "法师",
+        "weight": 53
+      },
+      {
+        "cls": "射手",
+        "weight": 7
+      }
+    ]
+  },
+  {
+    "name": "小火苗燃燃",
+    "mentions": 4,
+    "weighted": 327.1,
+    "videos": 4,
+    "senti": {
+      "强": 0,
+      "弱": 0,
+      "削": 0,
+      "Buff": 0
+    },
+    "tiers": [],
+    "classGuess": []
+  },
+  {
+    "name": "瑶光星星马",
+    "mentions": 5,
+    "weighted": 246,
+    "videos": 5,
+    "senti": {
+      "强": 0,
+      "弱": 0,
+      "削": 0,
+      "Buff": 0
+    },
+    "tiers": [],
+    "classGuess": []
+  }
+]

@@ -1,0 +1,1652 @@
+[
+  {
+    "hero": "画中少女格蕾",
+    "mentions": 2,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 3.5
+      }
+    ],
+    "consensus": 0,
+    "consensusTier": "T0",
+    "samples": [
+      {
+        "tier": "T0",
+        "ctx": "格蕾:这一刀给超模砍成普通法师了 轿晶现在平手无奇，操作性还是有 真空期和被蹲分身的缺点被放大swa晴ENEN",
+        "source": "ocr",
+        "bvid": "BV1Z4jC6hEnm",
+        "t": 425,
+        "author": ""
+      },
+      {
+        "tier": "T0",
+        "ctx": "格蕾几乎超模，能打败",
+        "source": "comment",
+        "bvid": "BV1WymZBsE1z",
+        "t": null,
+        "author": "嘲风殿下"
+      }
+    ]
+  },
+  {
+    "hero": "丽芙卡",
+    "mentions": 1,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 5.1
+      }
+    ],
+    "consensus": 0,
+    "consensusTier": "T0",
+    "samples": [
+      {
+        "tier": "T0",
+        "ctx": "丽芙卡已被加强成轮椅法师 ",
+        "source": "title",
+        "bvid": "BV1pNk1zRE5G",
+        "t": null,
+        "author": "dya皇甫"
+      }
+    ]
+  },
+  {
+    "hero": "双面教师林野",
+    "mentions": 1,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 7.8
+      }
+    ],
+    "consensus": 0,
+    "consensusTier": "T0",
+    "samples": [
+      {
+        "tier": "T0",
+        "ctx": "双面教师林野究竟强度如何？T0还是T3梯度！ ",
+        "source": "title",
+        "bvid": "BV1uBnozjE1H",
+        "t": null,
+        "author": "僵尸教授-"
+      }
+    ]
+  },
+  {
+    "hero": "爆破师苏",
+    "mentions": 1,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 6.5
+      }
+    ],
+    "consensus": 0,
+    "consensusTier": "T0",
+    "samples": [
+      {
+        "tier": "T0",
+        "ctx": "爆破师苏——她会是T0射手吗？ ",
+        "source": "title",
+        "bvid": "BV165Y96MECa",
+        "t": null,
+        "author": "无糖可乐鸭"
+      }
+    ]
+  },
+  {
+    "hero": "小火苗燃燃",
+    "mentions": 1,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 0.6
+      }
+    ],
+    "consensus": 0,
+    "consensusTier": "T0",
+    "samples": [
+      {
+        "tier": "T0",
+        "ctx": "小火苗轮椅成啥了？",
+        "source": "danmaku",
+        "bvid": "BV1bTMU63Ea2",
+        "t": null,
+        "author": ""
+      }
+    ]
+  },
+  {
+    "hero": "瑶光星星马",
+    "mentions": 1,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 1
+      }
+    ],
+    "consensus": 0,
+    "consensusTier": "T0",
+    "samples": [
+      {
+        "tier": "T0",
+        "ctx": "星星马依旧开局超标（可能会像25年的小蛇一样）",
+        "source": "comment",
+        "bvid": "BV1dT6bBrEDC",
+        "t": null,
+        "author": "黑大帅是区LEVEL67"
+      }
+    ]
+  },
+  {
+    "hero": "黑拳瓦格纳",
+    "mentions": 23,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 58.3
+      },
+      {
+        "tier": "T0.55",
+        "weight": 2.2
+      },
+      {
+        "tier": "T4",
+        "weight": 2
+      }
+    ],
+    "consensus": 0.23,
+    "consensusTier": "T0",
+    "samples": [
+      {
+        "tier": "T0",
+        "ctx": "黑拳'瓦格纳国JE 度纪疑似T02JE金 -证分NO 基本路吾光就被队友几",
+        "source": "ocr",
+        "bvid": "BV1UcvQBjEYe",
+        "t": 756,
+        "author": ""
+      },
+      {
+        "tier": "T0",
+        "ctx": "黑拳！超模大招强制擂台1v1！技能招架一切伤害！ ",
+        "source": "title",
+        "bvid": "BV1MumpBaEZt",
+        "t": null,
+        "author": "僵尸教授-"
+      },
+      {
+        "tier": "T0",
+        "ctx": "黑拳能否打败红绿 登上T0强度？超燃战士梯度排行！ ",
+        "source": "title",
+        "bvid": "BV1WymZBsE1z",
+        "t": null,
+        "author": "僵尸教授-"
+      },
+      {
+        "tier": "T0",
+        "ctx": "黑拳全面削弱！T0法师的天又亮了？超燃法师梯度排行合集！ ",
+        "source": "title",
+        "bvid": "BV1VxBpBEEkd",
+        "t": null,
+        "author": "僵尸教授-"
+      }
+    ]
+  },
+  {
+    "hero": "冷面千金竹月",
+    "mentions": 5,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 9.5
+      },
+      {
+        "tier": "T0.55",
+        "weight": 1
+      }
+    ],
+    "consensus": 0.29,
+    "consensusTier": "T0",
+    "samples": [
+      {
+        "tier": "T0",
+        "ctx": "冷面千金竹月！又是超模三体人？ ",
+        "source": "title",
+        "bvid": "BV1ncK5z6EhZ",
+        "t": null,
+        "author": "僵尸教授-"
+      },
+      {
+        "tier": "T0",
+        "ctx": "竹月克死了，不配t0",
+        "source": "danmaku",
+        "bvid": "BV1KiuqzoExC",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T0",
+        "ctx": "竹月还是太超模",
+        "source": "danmaku",
+        "bvid": "BV1KiuqzoExC",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T0.55",
+        "ctx": "竹月) t0.5强(8th",
+        "source": "comment",
+        "bvid": "BV1bTMU63Ea2",
+        "t": null,
+        "author": "十年老轮椅"
+      }
+    ]
+  },
+  {
+    "hero": "大祭司木西恩",
+    "mentions": 4,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 12.9
+      },
+      {
+        "tier": "T0.55",
+        "weight": 1
+      },
+      {
+        "tier": "T3",
+        "weight": 0.6
+      }
+    ],
+    "consensus": 0.33,
+    "consensusTier": "T0.5",
+    "samples": [
+      {
+        "tier": "T0",
+        "ctx": "大祭司跌落T0神坛？超燃肉盾篇强度梯度排行！ ",
+        "source": "title",
+        "bvid": "BV1Pd3ZznEsZ",
+        "t": null,
+        "author": "僵尸教授-"
+      },
+      {
+        "tier": "T0",
+        "ctx": "大祭司太轮椅了，网易赶紧削弱 ",
+        "source": "title",
+        "bvid": "BV1iyWM6mEYX",
+        "t": null,
+        "author": "bili_60155583832"
+      },
+      {
+        "tier": "T3",
+        "ctx": "木西恩强度放T3好",
+        "source": "danmaku",
+        "bvid": "BV1Pd3ZznEsZ",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T0.55",
+        "ctx": "大祭司、40th僵尸) 咸鱼两极分化，要不然t0.5要不然T2 ",
+        "source": "comment",
+        "bvid": "BV1bTMU63Ea2",
+        "t": null,
+        "author": "十年老轮椅"
+      }
+    ]
+  },
+  {
+    "hero": "僵尸博士",
+    "mentions": 10,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 18.1
+      },
+      {
+        "tier": "T4",
+        "weight": 1.2
+      },
+      {
+        "tier": "T1.55",
+        "weight": 1
+      }
+    ],
+    "consensus": 0.38,
+    "consensusTier": "T0.5",
+    "samples": [
+      {
+        "tier": "T0",
+        "ctx": "僵尸博士简单好上手，强度高，还有个英雄推荐，鸡块妹，会连招简直是超标怪 ",
+        "source": "title",
+        "bvid": "BV18V5jzUEdL",
+        "t": null,
+        "author": "猫帝CG俱乐部"
+      },
+      {
+        "tier": "T0",
+        "ctx": "僵尸博士正在摧毁超燃竞技场！四重真伤 超燃新赛季最强T0坦克！ ",
+        "source": "title",
+        "bvid": "BV1oH57zwEYD",
+        "t": null,
+        "author": "僵尸教授-"
+      },
+      {
+        "tier": "T0",
+        "ctx": "僵尸博士加木乃伊。这个阵营非常的超模，胜率巨高无比",
+        "source": "danmaku",
+        "bvid": "BV1Pd3ZznEsZ",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T0",
+        "ctx": "僵尸博士在新手局没人出减疗的情况下太轮椅了[星星眼]直接砍大招治疗效果这最显著和唯一的优势而已。坦克角色是用来跟着战士打伤害的对吧 那",
+        "source": "comment",
+        "bvid": "BV1UcvQBjEYe",
+        "t": null,
+        "author": "RJ不在线"
+      }
+    ]
+  },
+  {
+    "hero": "丧心护士海瑟",
+    "mentions": 3,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 1.2
+      },
+      {
+        "tier": "T1",
+        "weight": 1
+      }
+    ],
+    "consensus": 0.45,
+    "consensusTier": "T0.5",
+    "samples": [
+      {
+        "tier": "T1",
+        "ctx": "海瑟说了一大堆优点，结果就写个T1虽然T0.不行T0.5就可以了。",
+        "source": "comment",
+        "bvid": "BV1pBUxBAENo",
+        "t": null,
+        "author": "最终灭绝"
+      },
+      {
+        "tier": "T0",
+        "ctx": "海瑟只要会玩的就是T0。",
+        "source": "danmaku",
+        "bvid": "BV1pBUxBAENo",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T0",
+        "ctx": "海瑟是T0",
+        "source": "danmaku",
+        "bvid": "BV1pBUxBAENo",
+        "t": null,
+        "author": ""
+      }
+    ]
+  },
+  {
+    "hero": "玫瑰骑士",
+    "mentions": 7,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 4.2
+      },
+      {
+        "tier": "T1",
+        "weight": 1
+      },
+      {
+        "tier": "T3",
+        "weight": 0.6
+      }
+    ],
+    "consensus": 0.48,
+    "consensusTier": "T0.5",
+    "samples": [
+      {
+        "tier": "T0",
+        "ctx": "玫瑰，看一下他们谁更强，都是超模怪。",
+        "source": "comment",
+        "bvid": "BV1UL65Y8E4m",
+        "t": null,
+        "author": "李子杏哥"
+      },
+      {
+        "tier": "T0",
+        "ctx": "玫瑰那么超模都没学",
+        "source": "danmaku",
+        "bvid": "BV1UL65Y8E4m",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T0",
+        "ctx": "玫瑰上到T0",
+        "source": "danmaku",
+        "bvid": "BV1WqNaeiEQh",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T0",
+        "ctx": "玫瑰怎么办💪这些卡牌太超标了🌚不准出",
+        "source": "comment",
+        "bvid": "BV1aMN2eQEyg",
+        "t": null,
+        "author": "救赎蝶"
+      }
+    ]
+  },
+  {
+    "hero": "游游白柳仙",
+    "mentions": 2,
+    "tierVotes": [
+      {
+        "tier": "T1",
+        "weight": 1
+      },
+      {
+        "tier": "T0",
+        "weight": 1
+      }
+    ],
+    "consensus": 0.5,
+    "consensusTier": "T0.5",
+    "samples": [
+      {
+        "tier": "T1",
+        "ctx": "白柳仙的位置感觉过高了[吃瓜] 超低的倍率使她沦为了和西施类似的控制类工具人法师，这版本只有出冷缩一条出路，大招的控制也不够稳定，虽然无视y轴，但是对面硬待在你的圈里，队友支援不来，也很难打出好效果[无语]双人T1，四人T1.5已经够给这个",
+        "source": "comment",
+        "bvid": "BV11gKVzyELm",
+        "t": null,
+        "author": "爱玩蛋仔和猫鼠"
+      },
+      {
+        "tier": "T0",
+        "ctx": "白柳仙（强度超模） T1:",
+        "source": "comment",
+        "bvid": "BV1aMNUe8E9T",
+        "t": null,
+        "author": "梦游大师小闲"
+      }
+    ]
+  },
+  {
+    "hero": "劝学小子",
+    "mentions": 12,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 4.8
+      },
+      {
+        "tier": "T1",
+        "weight": 2.2
+      },
+      {
+        "tier": "T0.55",
+        "weight": 0.6
+      }
+    ],
+    "consensus": 0.53,
+    "consensusTier": "T0.5",
+    "samples": [
+      {
+        "tier": "T1",
+        "ctx": "劝学小子不应该是T1吗？",
+        "source": "danmaku",
+        "bvid": "BV1KiuqzoExC",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T1",
+        "ctx": "劝学依然对命中率不自信，给到t1最高了。",
+        "source": "comment",
+        "bvid": "BV1V52oBAETh",
+        "t": null,
+        "author": "正宗管理员"
+      },
+      {
+        "tier": "T0.55",
+        "ctx": "劝学还是t0.5已经三次了",
+        "source": "danmaku",
+        "bvid": "BV1V52oBAETh",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T0",
+        "ctx": "劝学排到t0",
+        "source": "danmaku",
+        "bvid": "BV1V52oBAETh",
+        "t": null,
+        "author": ""
+      }
+    ]
+  },
+  {
+    "hero": "蛋小黑",
+    "mentions": 67,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 45
+      },
+      {
+        "tier": "T1",
+        "weight": 8
+      },
+      {
+        "tier": "T0.55",
+        "weight": 3.2
+      },
+      {
+        "tier": "T2",
+        "weight": 2.6
+      },
+      {
+        "tier": "T4",
+        "weight": 2.2
+      },
+      {
+        "tier": "T3",
+        "weight": 1.6
+      },
+      {
+        "tier": "T1.55",
+        "weight": 0.6
+      }
+    ],
+    "consensus": 0.6,
+    "consensusTier": "T0.5",
+    "samples": [
+      {
+        "tier": "T0",
+        "ctx": "小黑新卡牌：孤胆英雄将成为版本答案，全能属性加成！【策划你来当7】 ",
+        "source": "title",
+        "bvid": "BV14MbHzbEC9",
+        "t": null,
+        "author": "大筒木狗蛋GODER"
+      },
+      {
+        "tier": "T0",
+        "ctx": "小黑新卡牌：孤胆英雄将成为版本答案，全能属性加成！【策划你来当7】 ",
+        "source": "title",
+        "bvid": "BV14MbHzbEC9",
+        "t": null,
+        "author": "大筒木狗蛋GODER"
+      },
+      {
+        "tier": "T3",
+        "ctx": "小黑可以排到T3了",
+        "source": "comment",
+        "bvid": "BV11gKVzyELm",
+        "t": null,
+        "author": "K黑哆哆"
+      },
+      {
+        "tier": "T0",
+        "ctx": "小黑太超模了",
+        "source": "danmaku",
+        "bvid": "BV14HZNYjER8",
+        "t": null,
+        "author": ""
+      }
+    ]
+  },
+  {
+    "hero": "蛋小粉",
+    "mentions": 58,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 24.4
+      },
+      {
+        "tier": "T1",
+        "weight": 9.6
+      },
+      {
+        "tier": "T2",
+        "weight": 5.2
+      },
+      {
+        "tier": "T0.55",
+        "weight": 3.2
+      },
+      {
+        "tier": "T3",
+        "weight": 1
+      },
+      {
+        "tier": "T4",
+        "weight": 1
+      }
+    ],
+    "consensus": 0.82,
+    "consensusTier": "T1",
+    "samples": [
+      {
+        "tier": "T0",
+        "ctx": "小粉除了神卡对面是超标，",
+        "source": "danmaku",
+        "bvid": "BV114Ysz2ENh",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T0",
+        "ctx": "小粉有点超模，于是",
+        "source": "comment",
+        "bvid": "BV12pAczTE3Q",
+        "t": null,
+        "author": "阿吴吴哥"
+      },
+      {
+        "tier": "T0",
+        "ctx": "小粉一起十分超模",
+        "source": "danmaku",
+        "bvid": "BV13H4y1w7VK",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T1",
+        "ctx": "小粉至少T1吧，我装出好没输过",
+        "source": "danmaku",
+        "bvid": "BV14HZNYjER8",
+        "t": null,
+        "author": ""
+      }
+    ]
+  },
+  {
+    "hero": "蛋小蓝",
+    "mentions": 88,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 72.8
+      },
+      {
+        "tier": "T2",
+        "weight": 14.8
+      },
+      {
+        "tier": "T3",
+        "weight": 10.1
+      },
+      {
+        "tier": "T1",
+        "weight": 8.6
+      },
+      {
+        "tier": "T0.55",
+        "weight": 3.4
+      },
+      {
+        "tier": "T1.55",
+        "weight": 3.2
+      },
+      {
+        "tier": "T4",
+        "weight": 2.6
+      },
+      {
+        "tier": "T5",
+        "weight": 0.6
+      }
+    ],
+    "consensus": 0.87,
+    "consensusTier": "T1",
+    "samples": [
+      {
+        "tier": "T3",
+        "ctx": "小蓝重我是你粉丝FT35 人peERESSU与 ER了5沽等现在引|有赛季筑己 全9 -多 国人监己 E这交才的下攻因后届，，",
+        "source": "ocr",
+        "bvid": "BV1seW5zfEBD",
+        "t": 36,
+        "author": ""
+      },
+      {
+        "tier": "T0",
+        "ctx": "小蓝最严厉的父亲，史上最超标的超燃新角色 ",
+        "source": "title",
+        "bvid": "BV1n2qWBfEk6",
+        "t": null,
+        "author": "97岁的懒羊羊"
+      },
+      {
+        "tier": "T0",
+        "ctx": "小蓝陨落无力再战？谁才是现版本T0法师！超燃梯度排行法师篇！ ",
+        "source": "title",
+        "bvid": "BV11gKVzyELm",
+        "t": null,
+        "author": "僵尸教授-"
+      },
+      {
+        "tier": "T0",
+        "ctx": "小蓝全新角色专属卡牌登场！！超标还是颜狗卡牌？ ",
+        "source": "title",
+        "bvid": "BV1aMN2eQEyg",
+        "t": null,
+        "author": "大筒木狗蛋GODER"
+      }
+    ]
+  },
+  {
+    "hero": "仔仔熊",
+    "mentions": 9,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 3.2
+      },
+      {
+        "tier": "T1",
+        "weight": 1.8
+      },
+      {
+        "tier": "T3",
+        "weight": 1
+      },
+      {
+        "tier": "T0.55",
+        "weight": 1
+      }
+    ],
+    "consensus": 1.11,
+    "consensusTier": "T1",
+    "samples": [
+      {
+        "tier": "T0",
+        "ctx": "仔仔熊一技能回血谁知道有多超标，都快赶上",
+        "source": "comment",
+        "bvid": "BV1CG3yzGEVJ",
+        "t": null,
+        "author": "领袖牌究小鱼丸"
+      },
+      {
+        "tier": "T3",
+        "ctx": "仔仔熊沦为T3垫底，抱人失误率过高且生存能力倒退明显 - 🐘小象多多坐稳T0.5王座，泡泡追踪+控制链体系堪称前期无敌的存在 --内容由@AI视频总结 生成，仅供参考【AI工具关注自取】",
+        "source": "comment",
+        "bvid": "BV1CG3yzGEVJ",
+        "t": null,
+        "author": "AI全文总结"
+      },
+      {
+        "tier": "T1",
+        "ctx": "仔仔熊的上限还是很高的，玩好了也不比T1差",
+        "source": "danmaku",
+        "bvid": "BV1CG3yzGEVJ",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T1",
+        "ctx": "仔仔熊至少T1",
+        "source": "danmaku",
+        "bvid": "BV1CG3yzGEVJ",
+        "t": null,
+        "author": ""
+      }
+    ]
+  },
+  {
+    "hero": "宁红夜",
+    "mentions": 2,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 1
+      },
+      {
+        "tier": "T3",
+        "weight": 0.6
+      }
+    ],
+    "consensus": 1.12,
+    "consensusTier": "T1",
+    "samples": [
+      {
+        "tier": "T3",
+        "ctx": "宁红夜削弱成T3了",
+        "source": "danmaku",
+        "bvid": "BV1qbJazHE3V",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T0",
+        "ctx": "宁红夜必须给我上T0，最强三体人不服输😡😡😡",
+        "source": "comment",
+        "bvid": "BV1uJ2GYrESa",
+        "t": null,
+        "author": "枫叶不玩红夜"
+      }
+    ]
+  },
+  {
+    "hero": "蛋小绿",
+    "mentions": 37,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 21.9
+      },
+      {
+        "tier": "T1",
+        "weight": 8.2
+      },
+      {
+        "tier": "T4",
+        "weight": 7.2
+      },
+      {
+        "tier": "T2",
+        "weight": 3.8
+      },
+      {
+        "tier": "T3",
+        "weight": 1
+      },
+      {
+        "tier": "T0.55",
+        "weight": 0.6
+      }
+    ],
+    "consensus": 1.16,
+    "consensusTier": "T1",
+    "samples": [
+      {
+        "tier": "T0",
+        "ctx": "小绿珊几ES7忆 双双列入T0基胡及了7到翅ss 人了 凡|Re生w 的、，| 人介直接把两号小能硬生生全部归为TO<丰 了60门人“天AS人",
+        "source": "ocr",
+        "bvid": "BV1uJ2GYrESa",
+        "t": 185,
+        "author": ""
+      },
+      {
+        "tier": "T0",
+        "ctx": "小绿熊 爽玩双四排 超燃竞技场版本超模阵容推荐！ ",
+        "source": "title",
+        "bvid": "BV1h1421C79V",
+        "t": null,
+        "author": "僵尸教授-"
+      },
+      {
+        "tier": "T4",
+        "ctx": "小绿削弱 不能普攻成为T4？核爆流带你重回神坛！ ",
+        "source": "title",
+        "bvid": "BV1ayQDYiEz4",
+        "t": null,
+        "author": "僵尸教授-"
+      },
+      {
+        "tier": "T0",
+        "ctx": "小绿(从上线至此从来没掉出过T0)、",
+        "source": "comment",
+        "bvid": "BV167RTBxEtD",
+        "t": null,
+        "author": "窝是砂子"
+      }
+    ]
+  },
+  {
+    "hero": "古风小生汪伦",
+    "mentions": 2,
+    "tierVotes": [
+      {
+        "tier": "T2",
+        "weight": 1
+      },
+      {
+        "tier": "T0",
+        "weight": 0.6
+      }
+    ],
+    "consensus": 1.25,
+    "consensusTier": "T1",
+    "samples": [
+      {
+        "tier": "T2",
+        "ctx": "汪伦27th) t2偏弱(28th",
+        "source": "comment",
+        "bvid": "BV1bTMU63Ea2",
+        "t": null,
+        "author": "十年老轮椅"
+      },
+      {
+        "tier": "T0",
+        "ctx": "汪伦以三形态回归了 T0级别 ",
+        "source": "danmaku",
+        "bvid": "BV1dT6bBrEDC",
+        "t": null,
+        "author": ""
+      }
+    ]
+  },
+  {
+    "hero": "蛋小黄",
+    "mentions": 46,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 23
+      },
+      {
+        "tier": "T4",
+        "weight": 7.8
+      },
+      {
+        "tier": "T1",
+        "weight": 6.8
+      },
+      {
+        "tier": "T3",
+        "weight": 3.6
+      },
+      {
+        "tier": "T2",
+        "weight": 3.2
+      },
+      {
+        "tier": "T0.55",
+        "weight": 1.2
+      }
+    ],
+    "consensus": 1.29,
+    "consensusTier": "T1",
+    "samples": [
+      {
+        "tier": "T0",
+        "ctx": "小黄新版本已经变成超模角色了 ",
+        "source": "title",
+        "bvid": "BV1DRsc6DEBt",
+        "t": null,
+        "author": "蛋大皇"
+      },
+      {
+        "tier": "T0",
+        "ctx": "小黄还是超模",
+        "source": "title",
+        "bvid": "BV15uHCzQEbC",
+        "t": null,
+        "author": "僵尸教授-"
+      },
+      {
+        "tier": "T1",
+        "ctx": "小黄能排t1吧 冷却缩了很多大招也缩了一丁点 手感优化了一点。主要是很耐打。除了滚动延长，最推荐。带刺尖壳 别的角色都是捡剩下的。",
+        "source": "comment",
+        "bvid": "BV14HZNYjER8",
+        "t": null,
+        "author": "mc幻客"
+      },
+      {
+        "tier": "T4",
+        "ctx": "小黄已经永远变成下水道了",
+        "source": "danmaku",
+        "bvid": "BV14HZNYjER8",
+        "t": null,
+        "author": ""
+      }
+    ]
+  },
+  {
+    "hero": "元气丸子",
+    "mentions": 3,
+    "tierVotes": [
+      {
+        "tier": "T1",
+        "weight": 0.6
+      },
+      {
+        "tier": "T0",
+        "weight": 0.6
+      },
+      {
+        "tier": "T0.55",
+        "weight": 0.6
+      }
+    ],
+    "consensus": 1.33,
+    "consensusTier": "T1.5",
+    "samples": [
+      {
+        "tier": "T1",
+        "ctx": "元气丸子有点低了吧，会玩就算没专属也能排T1",
+        "source": "danmaku",
+        "bvid": "BV1WymZBsE1z",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T0",
+        "ctx": "元气丸子差不多都能排，T0，他两个全是霸体",
+        "source": "danmaku",
+        "bvid": "BV1bTMU63Ea2",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T0.55",
+        "ctx": "元气感觉应该排不到t0.5吧。",
+        "source": "danmaku",
+        "bvid": "BV1bTMU63Ea2",
+        "t": null,
+        "author": ""
+      }
+    ]
+  },
+  {
+    "hero": "蛋小红",
+    "mentions": 32,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 16.6
+      },
+      {
+        "tier": "T4",
+        "weight": 8
+      },
+      {
+        "tier": "T1",
+        "weight": 1.6
+      },
+      {
+        "tier": "T0.55",
+        "weight": 1
+      },
+      {
+        "tier": "T2",
+        "weight": 0.6
+      }
+    ],
+    "consensus": 1.36,
+    "consensusTier": "T1.5",
+    "samples": [
+      {
+        "tier": "T4",
+        "ctx": "小红在这个模式变成最弱角色郝古贡 届电恭喜",
+        "source": "ocr",
+        "bvid": "BV1bycUz6Ep9",
+        "t": 40,
+        "author": ""
+      },
+      {
+        "tier": "T4",
+        "ctx": "小红在这个模式变成最弱角色7EE",
+        "source": "ocr",
+        "bvid": "BV1bycUz6Ep9",
+        "t": 40,
+        "author": ""
+      },
+      {
+        "tier": "T2",
+        "ctx": "小红不可能是T2，为什么他能打过",
+        "source": "danmaku",
+        "bvid": "BV14HZNYjER8",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T0",
+        "ctx": "小红这样的超模英雄。 而且，这对局，双人掏出",
+        "source": "comment",
+        "bvid": "BV1FdkBBmEiq",
+        "t": null,
+        "author": "永夜丧钟-awa"
+      }
+    ]
+  },
+  {
+    "hero": "失心熊",
+    "mentions": 19,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 4.6
+      },
+      {
+        "tier": "T1",
+        "weight": 3.6
+      },
+      {
+        "tier": "T3",
+        "weight": 2.2
+      },
+      {
+        "tier": "T0.55",
+        "weight": 1.2
+      },
+      {
+        "tier": "T2",
+        "weight": 1
+      },
+      {
+        "tier": "T1.55",
+        "weight": 0.6
+      },
+      {
+        "tier": "T4",
+        "weight": 0.6
+      }
+    ],
+    "consensus": 1.45,
+    "consensusTier": "T1.5",
+    "samples": [
+      {
+        "tier": "T1.55",
+        "ctx": "失心熊可以排上T1.5",
+        "source": "danmaku",
+        "bvid": "BV14HZNYjER8",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T2",
+        "ctx": "失心熊为啥是T2，有碾压者手甲全选血量有伤又有血。有三个钩子全选伤害，万物皆可秒。",
+        "source": "comment",
+        "bvid": "BV1CG3yzGEVJ",
+        "t": null,
+        "author": "大暥"
+      },
+      {
+        "tier": "T0",
+        "ctx": "失心熊那可是顶级开团位呀还是我之前纯纯的信仰英雄现在都不怎么玩了。",
+        "source": "danmaku",
+        "bvid": "BV1KiuqzoExC",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T0",
+        "ctx": "失心熊和交罚单这个组合很超标的",
+        "source": "danmaku",
+        "bvid": "BV1UcvQBjEYe",
+        "t": null,
+        "author": ""
+      }
+    ]
+  },
+  {
+    "hero": "饶舌诗人",
+    "mentions": 42,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 16.7
+      },
+      {
+        "tier": "T4",
+        "weight": 8
+      },
+      {
+        "tier": "T3",
+        "weight": 3.8
+      },
+      {
+        "tier": "T0.55",
+        "weight": 3.6
+      },
+      {
+        "tier": "T2",
+        "weight": 3.2
+      },
+      {
+        "tier": "T1",
+        "weight": 1.8
+      },
+      {
+        "tier": "T2.55",
+        "weight": 0.6
+      }
+    ],
+    "consensus": 1.7,
+    "consensusTier": "T1.5",
+    "samples": [
+      {
+        "tier": "T0",
+        "ctx": "饶舌大招指哪打哪？一秒5刀鸡块妹！超燃竞技场双T0新英雄最细攻略！轻松操作全场！ ",
+        "source": "title",
+        "bvid": "BV1SM4m197e7",
+        "t": null,
+        "author": "僵尸教授-"
+      },
+      {
+        "tier": "T1",
+        "ctx": "饶舌终于又回到T1了啊！！！！！！",
+        "source": "danmaku",
+        "bvid": "BV11gKVzyELm",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T1",
+        "ctx": "饶舌终于回归T1了！！！！",
+        "source": "danmaku",
+        "bvid": "BV11gKVzyELm",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T0",
+        "ctx": "饶舌带吸血不就成超模版刺猬了吗",
+        "source": "danmaku",
+        "bvid": "BV11gKVzyELm",
+        "t": null,
+        "author": ""
+      }
+    ]
+  },
+  {
+    "hero": "雷霆太奶",
+    "mentions": 14,
+    "tierVotes": [
+      {
+        "tier": "T2",
+        "weight": 8.6
+      },
+      {
+        "tier": "T1",
+        "weight": 3
+      },
+      {
+        "tier": "T0",
+        "weight": 1.2
+      },
+      {
+        "tier": "T3",
+        "weight": 1
+      },
+      {
+        "tier": "T1.55",
+        "weight": 1
+      },
+      {
+        "tier": "T4",
+        "weight": 0.6
+      }
+    ],
+    "consensus": 1.86,
+    "consensusTier": "T2",
+    "samples": [
+      {
+        "tier": "T2",
+        "ctx": "太奶间的品 RE的)绊玫 下站强度:T2安和本训汪4 Sr忆六和 要这却的属性对",
+        "source": "ocr",
+        "bvid": "BV1UcvQBjEYe",
+        "t": 582,
+        "author": ""
+      },
+      {
+        "tier": "T2",
+        "ctx": "太奶间的品 RE的)绊玫 下站强度:T2安和本训汪4 Sr忆六和 要这却的属性对",
+        "source": "ocr",
+        "bvid": "BV1UcvQBjEYe",
+        "t": 588,
+        "author": ""
+      },
+      {
+        "tier": "T1",
+        "ctx": "太奶也太低了吧，我玩一直连着赢，本以为能排个T1的，给我干到丅3来了，难道是因为我丢的准吗？[笑]",
+        "source": "comment",
+        "bvid": "BV1HWewz5EN6",
+        "t": null,
+        "author": "疯狂花少Fxy"
+      },
+      {
+        "tier": "T4",
+        "ctx": "太奶的要去世了都给我削成下水道了然后出这么个三体人",
+        "source": "danmaku",
+        "bvid": "BV1MumpBaEZt",
+        "t": null,
+        "author": ""
+      }
+    ]
+  },
+  {
+    "hero": "狸猫大力",
+    "mentions": 13,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 4.2
+      },
+      {
+        "tier": "T3",
+        "weight": 3
+      },
+      {
+        "tier": "T2",
+        "weight": 2
+      },
+      {
+        "tier": "T0.55",
+        "weight": 1
+      },
+      {
+        "tier": "T4",
+        "weight": 1
+      },
+      {
+        "tier": "T1.55",
+        "weight": 1
+      }
+    ],
+    "consensus": 1.89,
+    "consensusTier": "T2",
+    "samples": [
+      {
+        "tier": "T0.55",
+        "ctx": "狸猫历经三赛季逆袭封神，厚盾+短CD+眩晕技能组合成就T0.5掌控型坦克 - 💣法塔木乃伊从T0滑落T0.5，大招易被打断导致战略价值锐减 - 🧟",
+        "source": "comment",
+        "bvid": "BV1CG3yzGEVJ",
+        "t": null,
+        "author": "AI全文总结"
+      },
+      {
+        "tier": "T0",
+        "ctx": "狸猫强的超标了我打了20多把，硬生生没遇到一只[笑哭]",
+        "source": "comment",
+        "bvid": "BV1UcvQBjEYe",
+        "t": null,
+        "author": "大菠萝706"
+      },
+      {
+        "tier": "T2",
+        "ctx": "狸猫 小象 t2：鸡块妹 小熊 失心 袋鼠 ",
+        "source": "comment",
+        "bvid": "BV1WqNaeiEQh",
+        "t": null,
+        "author": "长夜月三七"
+      },
+      {
+        "tier": "T0",
+        "ctx": "狸猫可以上T0的，基本可以克全角色",
+        "source": "comment",
+        "bvid": "BV1WqNaeiEQh",
+        "t": null,
+        "author": "雇濯"
+      }
+    ]
+  },
+  {
+    "hero": "小太阳葵葵",
+    "mentions": 3,
+    "tierVotes": [
+      {
+        "tier": "T0",
+        "weight": 1
+      },
+      {
+        "tier": "T0.55",
+        "weight": 0.6
+      },
+      {
+        "tier": "T4",
+        "weight": 0.6
+      }
+    ],
+    "consensus": 1.91,
+    "consensusTier": "T2",
+    "samples": [
+      {
+        "tier": "T0.55",
+        "ctx": "小太阳葵葵：我的被动BUG有没有修？没修的话那我是不是T0.5？",
+        "source": "danmaku",
+        "bvid": "BV1WqNaeiEQh",
+        "t": null,
+        "author": ""
+      },
+      {
+        "tier": "T0",
+        "ctx": "葵葵上T0！！！",
+        "source": "comment",
+        "bvid": "BV1btKNzcEGB",
+        "t": null,
+        "author": "面包的面包屑"
+      },
+      {
+        "tier": "T4",
+        "ctx": "葵葵是下水道",
+        "source": "danmaku",
+        "bvid": "BV1fz9cYCEi5",
+        "t": null,
+        "author": ""
+      }
+    ]
+  },
+  {
+    "hero": "魔鬼蛋",
+    "mentions": 44,
+    "tierVotes": [
+      {
+        "tier": "T3",
+        "weight": 17.4
+      },
+      {
+        "tier": "T0",
+        "weight": 10.4
+      },
+      {
+        "tier": "T1",
+        "weight": 6.6
+      },
+      {
+        "tier": "T2",
+        "weight": 3.6
+      },
+      {
+        "tier": "T0.55",
+        "weight": 2.8
+      },
+      {
+        "tier": "T4",
+        "weight": 1.8
+      }
+    ],
+    "consensus": 1.92,
+    "consensusTier": "T2",
+    "samples": [
+      {
+        "tier": "T3",
+        "ctx": "魔鬼蛋崛起？T3最多的一集 超燃肉盾全英雄强度梯度排行！ ",
+        "source": "title",
+        "bvid": "BV1qnH6z2EWf",
+        "t": null,
+        "author": "僵尸教授-"
+      },
+      {
+        "tier": "T3",
+        "ctx": "魔鬼蛋新赛季还是T3？六大职业最终篇！超燃坦克梯度排行！ ",
+        "source": "title",
+        "bvid": "BV1WgBmBvEFq",
+        "t": null,
+        "author": "僵尸教授-"
+      },
+      {
+        "tier": "T0",
+        "ctx": "魔鬼蛋的冲锋距离，这张卡的强度都快远超飘忽不定了 突然惊吓：这张很难评，不过我喜欢 重型咸鱼：屁桃姐姐，如果我说这张卡牌的强度不如滞留装置你会不会生气[笑哭] 咸鱼斩：我觉得可以，但其实超标了，增加之后一技能180%倍率，甚至还能附带生命值",
+        "source": "comment",
+        "bvid": "BV14MbHzbEC9",
+        "t": null,
+        "author": "蜜拉不玩竹月"
+      },
+      {
+        "tier": "T0",
+        "ctx": "魔鬼蛋不算吗？现在32赛季，你管魔鬼80万血还不超标。",
+        "source": "danmaku",
+        "bvid": "BV14MbHzbEC9",
+        "t": null,
+        "author": ""
+      }
+    ]
+  },
+  {
+    "hero": "淘气丸子",
+    "mentions": 1,
+    "tierVotes": [
+      {
+        "tier": "T2",
+        "weight": 2.5
+      }
+    ],
+    "consensus": 2,
+    "consensusTier": "T2",
+    "samples": [
+      {
+        "tier": "T2",
+        "ctx": "淘气丸子:梯度从t2一跃至t0 有住敌方破综就是无限推人加上最高频率的普攻 不过还是害怕跳跃键和虚弱，操作空间4smRiUi",
+        "source": "ocr",
+        "bvid": "BV1Z4jC6hEnm",
+        "t": 40,
+        "author": ""
+      }
+    ]
+  },
+  {
+    "hero": "晨曦骑士蕾娜",
+    "mentions": 2,
+    "tierVotes": [
+      {
+        "tier": "T1",
+        "weight": 1
+      },
+      {
+        "tier": "T0.55",
+        "weight": 1
+      }
+    ],
+    "consensus": 2,
+    "consensusTier": "T2",
+    "samples": [
+      {
+        "tier": "T1",
+        "ctx": "蕾娜、10th小象、14th马、15th胖猫) t1偏强(25th袋鼠、19th",
+        "source": "comment",
+        "bvid": "BV1bTMU63Ea2",
+        "t": null,
+        "author": "十年老轮椅"
+      },
+      {
+        "tier": "T0.55",
+        "ctx": "蕾娜低了，起码得是T0.5[微笑]",
+        "source": "comment",
+        "bvid": "BV1bTMU63Ea2",
+        "t": null,
+        "author": "蕾娜信仰玩家"
+      }
+    ]
+  },
+  {
+    "hero": "刀盾狗",
+    "mentions": 2,
+    "tierVotes": [
+      {
+        "tier": "T4",
+        "weight": 1
+      },
+      {
+        "tier": "T0",
+        "weight": 0.6
+      }
+    ],
+    "consensus": 2.5,
+    "consensusTier": "T2.5",
+    "samples": [
+      {
+        "tier": "T4",
+        "ctx": "刀盾狗表示 :誰說多啦啦啦啦 是最弱的卡牌 我怎麼不覺得",
+        "source": "comment",
+        "bvid": "BV16DLb6REr7",
+        "t": null,
+        "author": "wqqauwa"
+      },
+      {
+        "tier": "T0",
+        "ctx": "刀盾狗可以t0",
+        "source": "danmaku",
+        "bvid": "BV1bTMU63Ea2",
+        "t": null,
+        "author": ""
+      }
+    ]
+  },
+  {
+    "hero": "小象哆哆",
+    "mentions": 3,
+    "tierVotes": [
+      {
+        "tier": "T4",
+        "weight": 8.3
+      },
+      {
+        "tier": "T0",
+        "weight": 3.1
+      }
+    ],
+    "consensus": 2.91,
+    "consensusTier": "T3",
+    "samples": [
+      {
+        "tier": "T0",
+        "ctx": "哆哆入全 曾排强度汪T0昌Nma ETA忆=。全 你就等着人被;抱二员2",
+        "source": "ocr",
+        "bvid": "BV1UcvQBjEYe",
+        "t": 234,
+        "author": ""
+      },
+      {
+        "tier": "T4",
+        "ctx": "小象哆哆是最弱英雄？一分钟教会你版本最强控制王！ ",
+        "source": "title",
+        "bvid": "BV1hE42157Ae",
+        "t": null,
+        "author": "傻蛋子奶酪"
+      },
+      {
+        "tier": "T0",
+        "ctx": "小象哆哆无论是高端局还是低端局我感觉强度是T0!",
+        "source": "danmaku",
+        "bvid": "BV1seW5zfEBD",
+        "t": null,
+        "author": ""
+      }
+    ]
+  },
+  {
+    "hero": "刺猬绷绷",
+    "mentions": 1,
+    "tierVotes": [
+      {
+        "tier": "T5",
+        "weight": 2.5
+      }
+    ],
+    "consensus": 3,
+    "consensusTier": "T3",
+    "samples": [
+      {
+        "tier": "T5",
+        "ctx": "绷绷上me划中-4押S胸[N/ 上和到235TUE人到E人的7 全5SRAT51一忆)慑两愉 这究季总算是有机会2zw.居) ERHVREIN到本的区卉",
+        "source": "ocr",
+        "bvid": "BV1seW5zfEBD",
+        "t": 390,
+        "author": ""
+      }
+    ]
+  }
+]

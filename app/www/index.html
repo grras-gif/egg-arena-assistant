@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#14181f">
+<title>蛋燃助手 · 超燃竞技场</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body { margin: 0; background: #14181f; color: #e8ecf2; font: 14px/1.5 system-ui, "PingFang SC", "Noto Sans SC", sans-serif; padding-bottom: 40px; }
+  header { position: sticky; top: 0; background: #14181fee; padding: 10px 14px; border-bottom: 1px solid #2a3342; z-index: 9; }
+  header b { font-size: 16px; } header span { color: #8ac6ff; font-size: 12px; margin-left: 6px; }
+  section { padding: 10px 14px; border-bottom: 1px solid #232c39; }
+  h3 { margin: 0 0 8px; font-size: 13px; color: #8ac6ff; font-weight: 600; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  select, input[type=text] { background: #1e2633; color: #e8ecf2; border: 1px solid #2f3b4d; border-radius: 8px; padding: 8px 10px; font-size: 14px; max-width: 100%; }
+  input[type=range] { width: 100%; }
+  .chip { display: inline-block; padding: 6px 10px; margin: 3px 3px 0 0; background: #1e2633; border: 1px solid #2f3b4d; border-radius: 16px; font-size: 12px; cursor: pointer; user-select: none; }
+  .chip.on { background: #1e88e5; border-color: #1e88e5; color: #fff; }
+  .cardbox { display: flex; flex-wrap: wrap; gap: 4px; max-height: 130px; overflow-y: auto; }
+  .card { padding: 5px 8px; border-radius: 8px; background: #1e2633; border: 1px solid #2f3b4d; font-size: 12px; cursor: pointer; }
+  .card.on { background: #2e7d32; border-color: #2e7d32; }
+  button { background: #1e88e5; color: #fff; border: 0; border-radius: 10px; padding: 10px 14px; font-size: 14px; font-weight: 600; }
+  button.ghost { background: #263041; }
+  #out { white-space: pre-wrap; font: 12px/1.6 ui-monospace, Menlo, monospace; background: #0e1218; border: 1px solid #232c39; border-radius: 10px; padding: 10px; min-height: 120px; margin: 10px 14px; }
+  .lbl { font-size: 11px; color: #93a4bb; margin: 6px 0 4px; }
+</style>
+</head>
+<body>
+<header><b>蛋燃助手</b><span>超燃竞技场 · 本地决策引擎</span></header>
+
+<section>
+  <h3>对局状态</h3>
+  <div class="row">
+    <select id="hero"></select>
+    <span class="lbl" style="margin:0">回合</span>
+    <input type="range" id="round" min="1" max="12" value="6" style="width:90px">
+    <span id="roundV" class="lbl" style="margin:0">R6</span>
+    <span class="lbl" style="margin:0">血量</span>
+    <input type="range" id="hp" min="0" max="100" value="80" style="width:90px">
+    <span id="hpV" class="lbl" style="margin:0">80%</span>
+    <span class="lbl" style="margin:0">缩圈</span>
+    <select id="zone"><option value="0">外圈</option><option value="1">中圈</option><option value="2">最终圈</option></select>
+  </div>
+  <div class="lbl">敌方英雄（点选，最多 3 个）</div>
+  <div id="enemyChips" class="row"></div>
+  <div class="lbl">当前可选卡牌（点选交给引擎排序）</div>
+  <input type="text" id="cardFilter" placeholder="搜索卡牌…" style="width:100%">
+  <div id="offerGrid" class="cardbox" style="margin-top:6px"></div>
+</section>
+
+<section>
+  <div class="row">
+    <button onclick="runDecide()">实时决策</button>
+    <button class="ghost" onclick="runBuild()">成型装路线</button>
+    <button class="ghost" onclick="runBP()">BP 建议</button>
+    <button class="ghost" onclick="clearAll()">清空</button>
+  </div>
+</section>
+
+<div id="out">点「实时决策」获取：选卡排序 / 打法时机 / 连招 / 对面卡牌提醒 / 高分段采用率。</div>
+
+<script src="engine.bundle.js"></script>
+<script>
+const $ = (id) => document.getElementById(id)
+const heroSel = $('hero')
+EggArena.HEROES.forEach(h => { const o = document.createElement('option'); o.value = h.name; o.textContent = h.name + '·' + h.cls; heroSel.appendChild(o) })
+heroSel.value = '魔鬼蛋'
+
+const enemies = new Set()
+EggArena.HEROES.filter(h => h.name !== heroSel.value).forEach(h => {
+  const c = document.createElement('span'); c.className = 'chip'; c.textContent = h.name
+  c.onclick = () => {
+    if (enemies.has(h.name)) { enemies.delete(h.name); c.classList.remove('on') }
+    else if (enemies.size < 3) { enemies.add(h.name); c.classList.add('on') }
+  }
+  $('enemyChips').appendChild(c)
+})
+
+let offers = new Set()
+const grid = $('offerGrid')
+function renderGrid(filter) {
+  grid.innerHTML = ''
+  EggArena.CARDS.filter(c => !filter || c.name.includes(filter)).forEach(c => {
+    const d = document.createElement('span')
+    d.className = 'card' + (offers.has(c.name) ? ' on' : '')
+    d.textContent = c.name
+    d.onclick = () => { if (offers.has(c.name)) offers.delete(c.name); else offers.add(c.name); renderGrid($('cardFilter').value) }
+    grid.appendChild(d)
+  })
+}
+renderGrid('')
+$('cardFilter').oninput = (e) => renderGrid(e.target.value)
+$('round').oninput = e => $('roundV').textContent = 'R' + e.target.value
+$('hp').oninput = e => $('hpV').textContent = e.target.value + '%'
+heroSel.onchange = () => { enemies.delete(heroSel.value) }
+
+function state() {
+  return { mode: 'arena', round: +$('round').value, hero: heroSel.value, hpPct: +$('hp').value,
+    zonePhase: +$('zone').value, enemies: [...enemies], offers: [...offers], owned: [], kills: 0, deaths: 0 }
+}
+const fmtAdoption = (p) => p ? `高分段采用率 ${(p.adoption*100).toFixed(0)}%（区间 ${(p.band[0]*100).toFixed(0)}-${(p.band[1]*100).toFixed(0)}%）｜${p.interpretation}` : ''
+function show(t) { $('out').textContent = t }
+
+function runDecide() {
+  const r = EggArena.decide(state())
+  if (r.error) return show('错误：' + r.error)
+  const L = []
+  L.push('【选卡推荐】' + (r.build?.pick || '—'))
+  ;(r.build?.ranked || []).slice(0,4).forEach(x => L.push(` ${x.score}  ${x.card}（${x.type}）${(x.why||[]).slice(0,2).join('；')}`))
+  if (r.build?.skipIfNoneAbove) L.push('⚠ ' + r.build.skipIfNoneAbove)
+  L.push('')
+  L.push('【打法/时机】')
+  ;(r.action?.top || []).slice(0,3).forEach(a => L.push(` [${a.score}] ${a.label}｜职业一致率 ${(a.proMatch.rate*100).toFixed(0)}%：${a.proMatch.note}`))
+  ;(r.action?.timelineNotes || []).slice(0,3).forEach(n => L.push('   · ' + n))
+  L.push('')
+  L.push('【连招】' + (r.combo?.sequence || []).map(s => s.name + (s.dmg ? `(${s.dmg})` : '')).join(' → '))
+  if (r.combo) L.push(`总伤 ${r.combo.totalDamage}｜控制 ${r.combo.totalCC}s｜${r.combo.note}`)
+  if (r.combo?.canKillTargets?.length) L.push('⚔ 可击杀：' + r.combo.canKillTargets.join(', '))
+  L.push('')
+  L.push('【对面卡牌提醒】')
+  ;(r.oppo || []).forEach(o => L.push(` ${o.hero}：${o.cards.map(c => c.card).join('、') || '语料不足'}`))
+  L.push('')
+  L.push(fmtAdoption(r.pro?.buildAdoption))
+  L.push('【召唤师技能】' + (r.summoner || []).map(s => s.name + '(CD' + s.cd + 's)').join(' / '))
+  show(L.join('\n'))
+}
+function runBuild() {
+  const b = EggArena.buildPath(heroSel.value, { mode: 'arena', enemies: [...enemies] })
+  const L = [`【${b.hero}（${b.cls}）成型装路线】`]
+  b.path.forEach(p => L.push(` ${p.step}. ${p.when} → ${p.card}（${p.type}/${p.domain}，效用${p.score}）${(p.why||[]).slice(0,1).join('')}`))
+  L.push('成型装：' + b.final.join(' + '))
+  L.push(fmtAdoption(b.adoption))
+  show(L.join('\n'))
+}
+function runBP() {
+  const a = EggArena.bpAdvice()
+  const L = ['【优先禁用】']
+  a.banFirst.forEach(x => L.push(` ${x.hero}（${x.cls}）威胁度${x.threat}｜共识${x.basis.tierConsensus || '-'}｜热度${Math.round(x.heat)}`))
+  L.push('【优先选取】')
+  a.pickPriority.forEach(x => L.push(` ${x.hero}（${x.cls}）威胁度${x.threat}｜共识${x.basis.tierConsensus || '-'}`))
+  show(L.join('\n'))
+}
+function clearAll() { offers.clear(); renderGrid($('cardFilter').value); show('已清空选卡。') }
+</script>
+</body>
+</html>

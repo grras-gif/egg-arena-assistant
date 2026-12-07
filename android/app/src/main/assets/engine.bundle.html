@@ -1,0 +1,14 @@
+<!doctype html>
+<html><head><meta charset="utf-8"></head><body>
+<script src="engine.bundle.js"></script>
+<script>
+// 安全面：入参非法/英雄未知时返回 {error} 而不是抛异常
+window.EggSafe = {
+  decide: function (s) {
+    try { var r = EggArena.decide(s); r.oppo = EggArena.opponentLikelyCards(s.enemies || []); return r }
+    catch (e) { return { error: String((e && e.message) || e) } }
+  },
+  oppo: function (hs) { try { return EggArena.opponentLikelyCards(hs || []) } catch (e) { return [] } },
+}
+</script>
+</body></html>

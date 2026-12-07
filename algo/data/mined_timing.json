@@ -1,0 +1,121 @@
+[
+  {
+    "anchor": "第1回合",
+    "weight": 25.3,
+    "keywords": [
+      {
+        "kw": "回合",
+        "weight": 25.3
+      },
+      {
+        "kw": "大招",
+        "weight": 22.5
+      }
+    ],
+    "examples": [
+      {
+        "ctx": "我第1回合拿到过大享，直接解锁大招",
+        "source": "danmaku",
+        "author": "僵尸教授-"
+      },
+      {
+        "ctx": "其实第1回合第3回合拿都可以",
+        "source": "danmaku",
+        "author": "笑烂你好香啊"
+      },
+      {
+        "ctx": "投稿：子子能消食片 第1回合扛毒过 子子能解锁大招后，抱到一个人，那个人能活动三分钟[doge] 击杀对方子子能，可使活动时间延长到5分钟[吃瓜] 子子能自己可活动",
+        "source": "comment",
+        "author": "a阿哟喂迪"
+      },
+      {
+        "ctx": "狼 蛋小红：狗 蛋小粉：猫 蛋小蓝：老鼠 按斗兽棋吃子规则打   [赞4] HA-A-black: 投稿：子子能消食片 第1回合扛毒过 子子能解锁大招后，抱到一个人，那个人能活动三分钟[doge] 击杀对方子子能，可使活动时间延长到5分钟[",
+        "source": "meta",
+        "author": "a阿哟喂迪"
+      }
+    ]
+  },
+  {
+    "anchor": "第3回合",
+    "weight": 14.8,
+    "keywords": [
+      {
+        "kw": "回合",
+        "weight": 14.8
+      }
+    ],
+    "examples": [
+      {
+        "ctx": "真的无语了，死的时候被魔鬼蛋暴摔了一下，从第3回合开始就挂在他头上，跟风筝一样，问题是还什么都不能干[笑]",
+        "source": "comment",
+        "author": "僵尸教授-"
+      },
+      {
+        "ctx": "其实第1回合第3回合拿都可以",
+        "source": "danmaku",
+        "author": "笑烂你好香啊"
+      }
+    ]
+  },
+  {
+    "anchor": "第2回合",
+    "weight": 13,
+    "keywords": [
+      {
+        "kw": "回合",
+        "weight": 13
+      }
+    ],
+    "examples": [
+      {
+        "ctx": "刺猬蹦蹦第2回合:我的浮木亖了。",
+        "source": "danmaku",
+        "author": ""
+      },
+      {
+        "ctx": "第2回合普攻一巴掌600多直接给我小蓝扇死了",
+        "source": "danmaku",
+        "author": "僵尸教授-"
+      }
+    ]
+  },
+  {
+    "anchor": "第9回合",
+    "weight": 2,
+    "keywords": [
+      {
+        "kw": "回合",
+        "weight": 2
+      }
+    ],
+    "examples": [
+      {
+        "ctx": "TS二第9回合人介到双5一92名18:三 /siI@I交TO的硬痢二本 |一[aaa 21本队，[号Use[<-|[和 一2 3一一 汪一一人 光国思、0 名)人书变形术力下、 WO7]",
+        "source": "ocr",
+        "author": ""
+      },
+      {
+        "ctx": "TS二第9回合人介到双5一92名18:三 /siI@I交TO的硬痢二本 |一[aaa 21本队，[号Use[<-|[和 一2 3一一 汪一一人 光国思、0 名)人书变形术力下、 WO7]",
+        "source": "ocr",
+        "author": ""
+      }
+    ]
+  },
+  {
+    "anchor": "第7回合",
+    "weight": 1,
+    "keywords": [
+      {
+        "kw": "回合",
+        "weight": 1
+      }
+    ],
+    "examples": [
+      {
+        "ctx": "竹可年和全-全om二一第7回合sm(天8919攻王 二5了GCTeeLEECEl 二六畏昌加民 、三本和一sa一 吾二 Ce SS1 本所一全 色1站 ss称SN严飞脑风暴KE 二权ET6) 高能激光代",
+        "source": "ocr",
+        "author": ""
+      }
+    ]
+  }
+]
