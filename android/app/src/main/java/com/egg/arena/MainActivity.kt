@@ -39,7 +39,8 @@ class MainActivity : Activity() {
                     "   · 悬浮点每 2 秒自动识别屏幕（回合/卡牌/英雄）\n" +
                     "   · 点小圆点展开完整推荐（选卡/打法/连招/对面卡牌提醒）\n" +
                     "   · 再点收起，几乎不占视野\n" +
-                    "面板上的滑条可手动校准血量，点击「换我方英雄」纠正识别"
+                    "面板上的滑条可手动校准血量，点击「我方」纠正识别\n" +
+                    "若悬浮点显示 ⚠ 错误，把文字发我；日志在\nAndroid/data/com.egg.arena/files/assistant.log"
             textSize = 14f
             setPadding(0, pad, 0, (10 * d).toInt())
         }
@@ -93,9 +94,10 @@ class MainActivity : Activity() {
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)
         if (requestCode == projectionRequest && resultCode == Activity.RESULT_OK && data != null) {
+            // MediaProjection 授权结果经 Intent extra 跨进程反序列化在部分系统上会崩溃，
+            // 改为静态持有（服务立即启动取用），Intent 里只放原始 code。
+            OverlayService.pendingConsent = OverlayService.Consent(resultCode, data)
             val svc = Intent(this, OverlayService::class.java)
-                .putExtra("code", resultCode)
-                .putExtra("data", data)
             if (Build.VERSION.SDK_INT >= 26) startForegroundService(svc) else startService(svc)
             finish()
         }

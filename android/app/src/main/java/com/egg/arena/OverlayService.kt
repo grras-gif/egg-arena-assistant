@@ -25,21 +25,33 @@ import android.view.Gravity
 import android.view.MotionEvent
 import android.view.View
 import android.view.WindowManager
-import android.webkit.WebView
 import android.widget.LinearLayout
 import android.widget.SeekBar
 import android.widget.TextView
+import android.widget.Toast
 import com.google.mlkit.vision.common.InputImage
 import com.google.mlkit.vision.text.TextRecognition
 import com.google.mlkit.vision.text.chinese.ChineseTextRecognizerOptions
 import org.json.JSONArray
 import org.json.JSONObject
+import java.io.File
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 
 /**
- * 悬浮窗助手：小圆点（默认收起，几乎不占视野）
- * 录屏 → ML Kit 中文 OCR（每 2.2s）→ 状态解析 → EggArena.decide → 更新悬浮窗
+ * 悬浮窗助手：
+ *  - 悬浮点在 onStartCommand 第一时间显示（不等引擎/录屏，任何一步失败都会在圆点上显示错误）
+ *  - MediaProjection 授权结果静态持有（部分系统对跨进程 extra 反序列化会崩）
+ *  - 录屏 → ML Kit 中文 OCR（每 2.2s）→ 状态解析 → EggArena.decide → 更新悬浮窗
  */
 class OverlayService : Service() {
+
+    data class Consent(val code: Int, val data: Intent)
+
+    companion object {
+        @Volatile var pendingConsent: Consent? = null
+    }
 
     private lateinit var wm: WindowManager
     private lateinit var main: Handler
@@ -53,6 +65,7 @@ class OverlayService : Service() {
     private var lexHeroes: List<String> = emptyList()
     private var lexCards: List<String> = emptyList()
     private var lastText = ""
+    private var logFile: File? = null
 
     // 对局状态（跨帧记忆）
     private var round = 1
@@ -69,7 +82,6 @@ class OverlayService : Service() {
     private var bubble: TextView? = null
     private var bubbleParams: WindowManager.LayoutParams? = null
     private var panel: LinearLayout? = null
-    private var panelParams: WindowManager.LayoutParams? = null
     private var panelText: TextView? = null
     private var hpLabel: TextView? = null
     private var expanded = false
@@ -83,19 +95,35 @@ class OverlayService : Service() {
         wm = getSystemService(WINDOW_SERVICE) as WindowManager
         main = Handler(Looper.getMainLooper())
         metrics = resources.displayMetrics
+        logFile = File(getExternalFilesDir(null) ?: filesDir, "assistant.log")
+        // 崩溃兜底：落盘 + 通知
+        val base = Thread.getDefaultUncaughtExceptionHandler()
+        Thread.setDefaultUncaughtExceptionHandler { t, e ->
+            log("CRASH on ${t.name}: ${e.stackTraceToString().take(2000)}")
+            base?.uncaughtException(t, e)
+        }
+    }
+
+    private fun log(msg: String) {
+        try {
+            logFile?.appendText(SimpleDateFormat("MM-dd HH:mm:ss", Locale.CHINA).format(Date()) + "  $msg\n")
+        } catch (_: Exception) {}
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
-        startForegroundNotif()
-        val code = intent?.getIntExtra("code", -1) ?: -1
-        val data = intent?.getParcelableExtra<Intent>("data")
-        if (code == -1 || data == null) {
+        log("═══ 服务启动 ═══")
+        try {
+            startForegroundNotif()
+        } catch (e: Exception) {
+            log("startForeground 失败: $e")
+            Toast.makeText(this, "前台服务启动失败: ${e.message?.take(80)}", Toast.LENGTH_LONG).show()
             stopSelf()
             return START_NOT_STICKY
         }
+        showBubble("助手启动中…")
+        startProjectionSafely()
         bridge = EngineBridge(this) {
-            setupOverlay()
-            startProjection(code, data)
+            stage("引擎已加载，识别中…")
             fetchLexicon()
         }
         bridge.init()
@@ -120,28 +148,37 @@ class OverlayService : Service() {
     }
 
     // ── 录屏 ────────────────────────────────────────────────
-    private fun startProjection(code: Int, data: Intent) {
-        val mpm = getSystemService(MEDIA_PROJECTION_SERVICE) as MediaProjectionManager
-        projection = mpm.getMediaProjection(code, data)
-        val w = metrics.widthPixels / 2
-        val h = metrics.heightPixels / 2
-        reader = ImageReader.newInstance(w, h, PixelFormat.RGBA_8888, 3)
-        vdisplay = projection?.createVirtualDisplay(
-            "egg-arena", w, h, metrics.densityDpi,
-            DisplayManager.VIRTUAL_DISPLAY_FLAG_AUTO_MIRROR, reader?.surface, null, null,
-        )
-        projection?.registerCallback(object : MediaProjection.Callback() {
-            override fun onStop() {
-                stopSelf()
-            }
-        }, main)
-        tick()
+    private fun startProjectionSafely() {
+        try {
+            val consent = pendingConsent
+                ?: run { fail("未拿到录屏授权（consent 为空）"); return }
+            val mpm = getSystemService(MEDIA_PROJECTION_SERVICE) as MediaProjectionManager
+            stage("创建投屏…")
+            projection = mpm.getMediaProjection(consent.code, consent.data)
+            pendingConsent = null
+            projection?.registerCallback(object : MediaProjection.Callback() {
+                override fun onStop() { stopSelf() }
+            }, main)
+            val w = metrics.widthPixels / 2
+            val h = metrics.heightPixels / 2
+            reader = ImageReader.newInstance(w, h, PixelFormat.RGBA_8888, 3)
+            vdisplay = projection?.createVirtualDisplay(
+                "egg-arena", w, h, metrics.densityDpi,
+                DisplayManager.VIRTUAL_DISPLAY_FLAG_AUTO_MIRROR, reader?.surface, null, null,
+            )
+            stage("录屏已启动，引擎加载中…")
+            tick()
+        } catch (e: Exception) {
+            fail("录屏失败: ${e.javaClass.simpleName}: ${e.message?.take(60)}")
+            log("projection 异常: ${e.stackTraceToString().take(1500)}")
+        }
     }
 
     private fun tick() {
         try {
             captureOnce()
-        } catch (_: Exception) {
+        } catch (e: Exception) {
+            log("capture 异常: $e")
         }
         main.postDelayed({ if (projection != null) tick() }, 2200)
     }
@@ -166,8 +203,8 @@ class OverlayService : Service() {
             img.close()
         }
         recognizer.process(InputImage.fromBitmap(bitmap, 0))
-            .addOnSuccessListener { v -> handleText(v.text) }
-            .addOnFailureListener { }
+            .addOnSuccessListener { v -> if (v.text.isNotBlank()) handleText(v.text) }
+            .addOnFailureListener { e -> log("OCR 失败: ${e.message?.take(80)}") }
     }
 
     // ── 识别结果处理 ────────────────────────────────────────
@@ -178,16 +215,11 @@ class OverlayService : Service() {
         val heroes = Parser.matchHeroes(text, lexHeroes, lexCards)
         round = Parser.roundOf(text, round)
 
-        // 我方英雄：第一次识别到的英雄先当作我方；其余记为敌方
         if (myHero.isEmpty() && heroes.isNotEmpty()) myHero = heroes.first()
         for (h in heroes) {
             if (h != myHero && enemies.size < 3) enemies.add(h)
         }
-        // 选卡界面的卡：进 offers；对局中见到的卡：进已持有
         val offers = cards.take(6)
-        if (cards.isNotEmpty() && offers.isEmpty()) {
-            for (c in cards) if (owned.size < 5) owned.add(c)
-        }
         val sig = offers.joinToString(",") + "|" + round + "|" + myHero + "|" + enemies.joinToString(",")
         if (sig != lastOffersSig && !deciding) {
             lastOffersSig = sig
@@ -203,15 +235,14 @@ class OverlayService : Service() {
         bridge.call("EggSafe.decide($st)") { raw ->
             deciding = false
             try {
-                val clean = raw.trim()
-                    .removePrefix("\"").removeSuffix("\"")
-                val r = JSONObject(clean)
+                val r = JSONObject(raw.trim().removePrefix("\"").removeSuffix("\""))
                 if (r.has("error")) {
                     updateBubble("⚠ " + r.optString("error").take(18))
                     return@call
                 }
                 render(r)
-            } catch (_: Exception) {
+            } catch (e: Exception) {
+                log("渲染异常: $e")
             }
         }
     }
@@ -284,48 +315,73 @@ class OverlayService : Service() {
         bubble?.text = text
     }
 
-    // ── 悬浮窗 UI ──────────────────────────────────────────
-    private fun setupOverlay() {
-        val d = metrics.density
-        fun pillBg(color: String): GradientDrawable =
-            GradientDrawable().apply { setColor(Color.parseColor(color)); cornerRadius = 14 * d }
+    private fun stage(msg: String) {
+        log(msg)
+        if (!expanded) updateBubble(msg.take(8))
+        panelText?.text = msg
+    }
 
-        // 小圆点（可拖动；点击展开）
-        val bp = WindowManager.LayoutParams(
-            (52 * d).toInt(), (52 * d).toInt(),
-            WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,
-            WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE,
-            PixelFormat.TRANSLUCENT,
-        ).apply {
-            gravity = Gravity.TOP or Gravity.START
-            x = 24; y = (metrics.heightPixels * 0.18).toInt()
-        }
-        bubbleParams = bp
-        val b = TextView(this).apply {
-            text = "蛋"
-            textSize = 15f
-            setTextColor(Color.WHITE)
-            gravity = Gravity.CENTER
-            background = pillBg("#CC1E88E5")
-            var downX = 0f; var downY = 0f; var moved = false
-            setOnTouchListener { v, ev ->
-                when (ev.action) {
-                    MotionEvent.ACTION_DOWN -> { downX = ev.rawX; downY = ev.rawY; moved = false; true }
-                    MotionEvent.ACTION_MOVE -> {
-                        val dx = (ev.rawX - downX).toInt(); val dy = (ev.rawY - downY).toInt()
-                        if (Math.abs(dx) + Math.abs(dy) > 14) moved = true
-                        bp.x += dx; bp.y += dy; downX = ev.rawX; downY = ev.rawY
-                        wm.updateViewLayout(v, bp); true
+    private fun fail(msg: String) {
+        log("FAIL: $msg")
+        updateBubble("⚠")
+        panelText?.text = "⚠ $msg\n（详情见 Android/data/com.egg.arena/files/assistant.log）"
+        Toast.makeText(this, msg, Toast.LENGTH_LONG).show()
+    }
+
+    // ── 悬浮窗 UI ──────────────────────────────────────────
+    private fun showBubble(initial: String) {
+        if (bubble != null) return
+        try {
+            val d = metrics.density
+            fun pillBg(color: String): GradientDrawable =
+                GradientDrawable().apply { setColor(Color.parseColor(color)); cornerRadius = 14 * d }
+
+            val bp = WindowManager.LayoutParams(
+                (56 * d).toInt(), (56 * d).toInt(),
+                WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,
+                WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE,
+                PixelFormat.TRANSLUCENT,
+            ).apply {
+                gravity = Gravity.TOP or Gravity.START
+                x = 24; y = (metrics.heightPixels * 0.18).toInt()
+            }
+            bubbleParams = bp
+            val b = TextView(this).apply {
+                text = initial.take(4)
+                textSize = 13f
+                setTextColor(Color.WHITE)
+                gravity = Gravity.CENTER
+                background = pillBg("#CC1E88E5")
+                var downX = 0f; var downY = 0f; var moved = false
+                setOnTouchListener { v, ev ->
+                    when (ev.action) {
+                        MotionEvent.ACTION_DOWN -> { downX = ev.rawX; downY = ev.rawY; moved = false; true }
+                        MotionEvent.ACTION_MOVE -> {
+                            val dx = (ev.rawX - downX).toInt(); val dy = (ev.rawY - downY).toInt()
+                            if (Math.abs(dx) + Math.abs(dy) > 14) moved = true
+                            bp.x += dx; bp.y += dy; downX = ev.rawX; downY = ev.rawY
+                            wm.updateViewLayout(v, bp); true
+                        }
+                        MotionEvent.ACTION_UP -> { if (!moved) togglePanel(); true }
+                        else -> false
                     }
-                    MotionEvent.ACTION_UP -> { if (!moved) togglePanel(); true }
-                    else -> false
                 }
             }
+            bubble = b
+            wm.addView(b, bp)
+            buildPanel()
+            log("悬浮窗已显示")
+        } catch (e: Exception) {
+            log("悬浮窗创建失败: ${e.stackTraceToString().take(1200)}")
+            Toast.makeText(this, "悬浮窗创建失败: ${e.message?.take(60)}（请确认 ① 已授权）", Toast.LENGTH_LONG).show()
         }
-        bubble = b
-        wm.addView(b, bp)
+    }
 
-        // 展开面板
+    private fun buildPanel() {
+        val d = metrics.density
+        fun pillBg(color: String): GradientDrawable =
+            GradientDrawable().apply { setColor(Color.parseColor(color)); cornerRadius = 10 * d }
+
         val pp = WindowManager.LayoutParams(
             (metrics.widthPixels * 0.62).toInt(),
             WindowManager.LayoutParams.WRAP_CONTENT,
@@ -336,7 +392,6 @@ class OverlayService : Service() {
             gravity = Gravity.TOP or Gravity.START
             x = 24; y = (metrics.heightPixels * 0.14).toInt()
         }
-        panelParams = pp
         val p = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             background = pillBg("#E614181F")
@@ -359,11 +414,11 @@ class OverlayService : Service() {
         val hpSeek = SeekBar(this).apply {
             max = 100; progress = hpPct
             setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
-                override fun onProgressChanged(s: SeekBar?, v: Int, f: Boolean) {
-                    hpPct = v; hpLabel?.text = "血量 $v%"
-                }
+                override fun onProgressChanged(s: SeekBar?, v: Int, f: Boolean) { hpPct = v; hpLabel?.text = "血量 $v%" }
                 override fun onStartTrackingTouch(s: SeekBar?) {}
-                override fun onStopTrackingTouch(s: SeekBar?) { decideNow(lastOffersSig.substringBefore("|").split(",").filter { it.isNotEmpty() }) }
+                override fun onStopTrackingTouch(s: SeekBar?) {
+                    decideNow(lastOffersSig.substringBefore("|").split(",").filter { it.isNotEmpty() })
+                }
             })
         }
         hpLabel = TextView(this).apply { text = "血量 $hpPct%"; textSize = 11f; setTextColor(Color.WHITE) }
@@ -382,13 +437,11 @@ class OverlayService : Service() {
     }
 
     private fun cycleHero() {
-        val candidates = listOf(myHero) + enemies.toList()
-        if (candidates.size < 2) return
-        // 在已识别英雄间轮换：第一个换到下一个
-        val all = (candidates + (lexHeroes.filter { it !in candidates })).distinct()
+        val candidates = listOf(myHero).filter { it.isNotEmpty() } + enemies.toList()
+        val all = (candidates + lexHeroes).distinct()
+        if (all.isEmpty()) return
         val idx = all.indexOf(myHero)
         val next = all[(idx + 1) % all.size]
-        // 原我方进入敌方候选，新的我方从敌方里移除
         if (myHero.isNotEmpty()) enemies.add(myHero)
         enemies.remove(next)
         myHero = next
@@ -401,7 +454,7 @@ class OverlayService : Service() {
         expanded = !expanded
         panel?.visibility = if (expanded) View.VISIBLE else View.GONE
         if (expanded) {
-            main.postDelayed({ if (expanded) togglePanel() }, 12000) // 12s 后自动收起，不挡视野
+            main.postDelayed({ if (expanded) togglePanel() }, 12000)
         }
     }
 
@@ -415,13 +468,16 @@ class OverlayService : Service() {
                 j.optJSONArray("cards")?.let { a -> for (i in 0 until a.length()) cs.add(a.getString(i)) }
                 lexHeroes = hs
                 lexCards = cs
-            } catch (_: Exception) {
+                log("词表就绪: 英雄${hs.size} 卡牌${cs.size}")
+            } catch (e: Exception) {
+                log("词表解析失败: $e")
             }
         }
     }
 
     override fun onDestroy() {
         super.onDestroy()
+        log("服务销毁")
         try { bubble?.let { wm.removeView(it) } } catch (_: Exception) {}
         try { panel?.let { wm.removeView(it) } } catch (_: Exception) {}
         try { vdisplay?.release() } catch (_: Exception) {}
